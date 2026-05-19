@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://new-sv-auto-test.web.app/sitemap.xml

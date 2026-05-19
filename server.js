@@ -20,6 +20,16 @@ http.createServer((req,res)=>{
   if (!file.startsWith(root + path.sep) && file !== root) { res.writeHead(403); return res.end('Forbidden'); }
   fs.readFile(file, (err, data)=>{
     if (err && !path.extname(file)) {
+      const cleanHtml = `${file}.html`;
+      if (cleanHtml.startsWith(root + path.sep)) {
+        try {
+          const cleanData = fs.readFileSync(cleanHtml);
+          res.writeHead(200, {'Content-Type': types['.html']});
+          return res.end(cleanData);
+        } catch (_) {}
+      }
+    }
+    if (err && !path.extname(file)) {
       const fallback = path.join(root, 'index.html');
       return fs.readFile(fallback, (fallbackErr, fallbackData)=>{
         if (fallbackErr) { res.writeHead(404); return res.end('Not found'); }

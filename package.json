@@ -1,0 +1,15 @@
+{
+  "name": "sv-enterprises-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate": "node generate-seo-pages.js",
+    "serve": "node server.js 5500",
+    "firebase:emulate": "npm run generate && firebase emulators:start --only hosting",
+    "firebase:deploy": "npm run generate && firebase deploy --only hosting",
+    "firebase:deploy:rules": "firebase deploy --only firestore:rules"
+  },
+  "devDependencies": {
+    "firebase-tools": "^14.0.0"
+  }
+}

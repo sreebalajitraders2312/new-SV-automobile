@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SV Enterprises - Automobile Spare Parts Bangalore</title>
+  <base href="/" />
+  <meta name="description" content="SV Enterprises is a Bangalore wholesale dealer for automobile spare parts and industrial products with category-wise product enquiry support." />
+  <meta name="keywords" content="automobile spare parts Bangalore, industrial products Bangalore, wholesale spare parts dealer, SV Enterprises" />
+  <link rel="canonical" href="https://new-sv-auto-test.web.app/" />
+  <meta property="og:title" content="SV Enterprises - Automobile Spare Parts Bangalore" />
+  <meta property="og:description" content="Wholesale automobile spare parts and industrial products dealer in Bangalore." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://new-sv-auto-test.web.app/" />
+  <script type="application/ld+json" id="structured-data">{"@context":"https://schema.org","@type":"LocalBusiness","name":"SV Enterprises","url":"https://new-sv-auto-test.web.app/","address":{"@type":"PostalAddress","addressLocality":"Bangalore","addressRegion":"Karnataka","addressCountry":"IN"}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
@@ -403,6 +412,37 @@
       line-height: 1.65;
     }
 
+    .hero-points {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .hero-point {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--blue);
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .hero-point-badge {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--orange);
+      color: #ffffff;
+      box-shadow: 0 10px 18px rgba(255, 106, 0, 0.22);
+    }
+
+    .hero-point-badge svg {
+      width: 15px;
+      height: 15px;
+    }
+
     .hero-actions {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 192px));
@@ -558,6 +598,94 @@
       backdrop-filter: blur(12px);
       -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
       mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+    }
+
+    .hero-mode-switch {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 18px;
+      padding: 10px;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 34px;
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 20px 42px rgba(7, 24, 39, 0.1);
+    }
+
+    .hero-mode-btn {
+      min-height: 72px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid transparent;
+      border-radius: 26px;
+      background: transparent;
+      color: var(--blue);
+      font-size: 16px;
+      font-weight: 800;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .hero-mode-btn svg {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 auto;
+    }
+
+    .hero-mode-btn.active {
+      background: linear-gradient(180deg, #ff7b1f, var(--orange));
+      border-color: rgba(255, 106, 0, 0.28);
+      color: #ffffff;
+      box-shadow: 0 16px 30px rgba(255, 106, 0, 0.24);
+    }
+
+    .hero-mode-btn:not(.active) {
+      background: #ffffff;
+      border-color: rgba(7, 54, 90, 0.1);
+      color: var(--blue);
+    }
+
+    body[data-home-mode="industrial"] .hero {
+      background:
+        radial-gradient(ellipse 48% 38% at 82% 16%, rgba(73, 118, 160, 0.16), transparent 68%),
+        linear-gradient(rgba(7, 54, 90, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(7, 54, 90, 0.05) 1px, transparent 1px),
+        #ffffff;
+      background-size: auto, 34px 34px, 34px 34px, auto;
+    }
+
+    body[data-home-mode="industrial"] .hero-title span,
+    body[data-home-mode="industrial"] #page-home .section-title span,
+    body[data-home-mode="industrial"] #page-home .kicker,
+    body[data-home-mode="industrial"] #page-home .text-link,
+    body[data-home-mode="industrial"] #page-home .brand-text {
+      color: #4976a0;
+    }
+
+    body[data-home-mode="industrial"] .hero-point-badge {
+      background: #4976a0;
+      box-shadow: 0 10px 18px rgba(73, 118, 160, 0.24);
+    }
+
+    body[data-home-mode="industrial"] .hero-mode-btn.active {
+      background: linear-gradient(180deg, #5a86b0, #4976a0);
+      border-color: rgba(73, 118, 160, 0.3);
+      box-shadow: 0 16px 30px rgba(73, 118, 160, 0.24);
+    }
+
+    body[data-home-mode="industrial"] #page-home .card:hover,
+    body[data-home-mode="industrial"] #page-home .card:focus-visible,
+    body[data-home-mode="industrial"] #page-home .product-tile:hover,
+    body[data-home-mode="industrial"] #page-home .product-tile:focus-visible {
+      border-color: rgba(73, 118, 160, 0.28);
+    }
+
+    body[data-home-mode="industrial"] #page-home .mini-btn {
+      border-color: rgba(73, 118, 160, 0.28);
+      background: rgba(73, 118, 160, 0.08);
+      color: #4976a0;
     }
 
     .hero-brand-label {
@@ -1054,6 +1182,179 @@
       margin-bottom: 14px;
     }
 
+    .category-catalog {
+      display: grid;
+      gap: 18px;
+    }
+
+    .category-breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      color: var(--soft);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .category-breadcrumb button {
+      border: 0;
+      background: transparent;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 0;
+    }
+
+    .category-breadcrumb span[aria-hidden="true"] {
+      color: #a3afbc;
+    }
+
+    .catalog-hero {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 24px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(245, 248, 252, 0.98)),
+        linear-gradient(rgba(7, 54, 90, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(7, 54, 90, 0.045) 1px, transparent 1px);
+      background-size: auto, 38px 38px, 38px 38px;
+      box-shadow: var(--shadow-sm);
+      padding: 26px;
+    }
+
+    .catalog-hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -60px -70px auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 106, 0, 0.18), transparent 66%);
+      pointer-events: none;
+    }
+
+    .catalog-title {
+      position: relative;
+      z-index: 1;
+      max-width: 620px;
+    }
+
+    .catalog-title h1 {
+      font-family: var(--display);
+      font-size: clamp(40px, 5vw, 62px);
+      line-height: 0.95;
+    }
+
+    .catalog-title p {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 620px;
+    }
+
+    .catalog-toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(180px, 240px);
+      gap: 14px;
+      margin-top: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .catalog-filter-btn,
+    .catalog-sort {
+      min-height: 58px;
+      border: 1px solid rgba(7, 54, 90, 0.12);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 14px 30px rgba(7, 24, 39, 0.06);
+    }
+
+    .catalog-filter-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 12px;
+      padding: 0 18px;
+      color: var(--blue);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .catalog-filter-btn svg {
+      width: 19px;
+      height: 19px;
+      flex: 0 0 auto;
+    }
+
+    .catalog-filter-badge {
+      min-width: 24px;
+      height: 24px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--orange);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .catalog-sort {
+      width: 100%;
+      color: var(--blue);
+      padding: 0 18px;
+      font-size: 17px;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .catalog-subbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .catalog-count {
+      color: var(--muted);
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    .catalog-view-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .catalog-view-btn {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(7, 54, 90, 0.12);
+      border-radius: 14px;
+      background: #ffffff;
+      color: var(--blue);
+      box-shadow: 0 10px 24px rgba(7, 24, 39, 0.05);
+    }
+
+    .catalog-view-btn.active {
+      background: rgba(255, 106, 0, 0.1);
+      border-color: rgba(255, 106, 0, 0.22);
+      color: var(--orange);
+    }
+
+    .catalog-view-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
     .chip-row,
     .chips {
       display: flex;
@@ -1139,9 +1440,243 @@
 
     .category-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, var(--category-card-width));
-      justify-content: center;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
+    }
+
+    .category-overview-shell {
+      display: grid;
+      gap: 20px;
+    }
+
+    .category-overview-hero {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 24px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(244, 248, 252, 0.98)),
+        linear-gradient(rgba(7, 54, 90, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(7, 54, 90, 0.045) 1px, transparent 1px);
+      background-size: auto, 38px 38px, 38px 38px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-overview-hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -60px -70px auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 106, 0, 0.16), transparent 68%);
+    }
+
+    .category-overview-hero h1 {
+      position: relative;
+      z-index: 1;
+      font-family: var(--display);
+      font-size: clamp(40px, 5vw, 62px);
+      line-height: 0.95;
+    }
+
+    .category-overview-hero p {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .category-overview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .category-overview-card {
+      min-width: 0;
+      display: grid;
+      gap: 12px;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 22px;
+      background: #ffffff;
+      color: inherit;
+      text-align: left;
+      padding: 16px;
+      box-shadow: 0 16px 34px rgba(7, 24, 39, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .category-overview-card:hover,
+    .category-overview-card:focus-visible {
+      outline: none;
+      transform: translateY(-3px);
+      border-color: rgba(255, 106, 0, 0.24);
+      box-shadow: 0 22px 40px rgba(7, 24, 39, 0.12);
+    }
+
+    .category-overview-card .cat-visual {
+      height: 112px;
+      margin-bottom: 0;
+    }
+
+    .category-overview-card h3 {
+      font-family: var(--display);
+      font-size: 28px;
+      line-height: 0.98;
+    }
+
+    .category-overview-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+      min-height: 40px;
+    }
+
+    .category-overview-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .category-overview-count {
+      color: var(--soft);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .category-overview-link {
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .catalog-card {
+      min-width: 0;
+      display: grid;
+      grid-template-rows: 170px auto auto auto auto;
+      gap: 10px;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 20px;
+      background: #ffffff;
+      padding: 14px;
+      box-shadow: 0 16px 34px rgba(7, 24, 39, 0.08);
+      color: inherit;
+      text-align: left;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .catalog-card:hover,
+    .catalog-card:focus-visible {
+      outline: none;
+      transform: translateY(-3px);
+      border-color: rgba(255, 106, 0, 0.24);
+      box-shadow: 0 22px 40px rgba(7, 24, 39, 0.12);
+    }
+
+    .catalog-card-visual {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      background:
+        radial-gradient(circle at 30% 22%, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0) 38%),
+        linear-gradient(180deg, #f7f9fc, #edf2f7);
+      display: grid;
+      place-items: center;
+    }
+
+    .catalog-card-visual::after {
+      content: "";
+      position: absolute;
+      inset: auto 14px 10px;
+      height: 18px;
+      border-radius: 999px;
+      background: radial-gradient(ellipse at center, rgba(7, 24, 39, 0.18), transparent 72%);
+      filter: blur(4px);
+    }
+
+    .catalog-card-visual img {
+      position: relative;
+      z-index: 1;
+      width: 88%;
+      height: 88%;
+      object-fit: contain;
+      filter: drop-shadow(0 14px 16px rgba(7, 24, 39, 0.16));
+    }
+
+    .catalog-card-visual .catalog-visual-fallback {
+      position: relative;
+      z-index: 1;
+      color: var(--orange);
+      font-family: var(--display);
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .catalog-card h3 {
+      font-family: var(--display);
+      font-size: 32px;
+      line-height: 0.98;
+    }
+
+    .catalog-oem {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .catalog-desc {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+      min-height: 44px;
+    }
+
+    .catalog-brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      min-height: 30px;
+      border: 1px solid rgba(7, 54, 90, 0.2);
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--blue);
+      padding: 0 12px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .catalog-enquire {
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ff7b1f, var(--orange));
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: 0 12px 24px rgba(255, 106, 0, 0.22);
+    }
+
+    .catalog-enquire svg {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
     }
 
     .vehicle-type-list {
@@ -1263,110 +1798,342 @@
     }
 
     .detail-grid {
-      display: grid;
-      grid-template-columns: minmax(360px, 0.8fr) minmax(0, 1.2fr);
-      gap: 28px;
-      align-items: start;
+      display: block;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .detail-sheet {
+      overflow: hidden;
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 28px;
+      background: #ffffff;
+      box-shadow: 0 22px 56px rgba(7, 24, 39, 0.1);
     }
 
     .detail-hero {
-      position: sticky;
-      top: 96px;
-      min-height: 440px;
+      position: relative;
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid rgba(7, 54, 90, 0.08);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(246, 249, 252, 0.98)),
+        linear-gradient(rgba(7, 54, 90, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(7, 54, 90, 0.045) 1px, transparent 1px);
+      background-size: auto, 34px 34px, 34px 34px;
+    }
+
+    .detail-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 0;
+      background: transparent;
+      color: var(--blue);
+      font-size: 15px;
+      font-weight: 800;
+      padding: 0;
+    }
+
+    .detail-back svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+
+    .detail-favorite {
+      position: absolute;
+      top: 38px;
+      right: 18px;
+      width: 50px;
+      height: 50px;
       display: grid;
       place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      background:
-        radial-gradient(ellipse at center, rgba(255, 106, 0, 0.14), transparent 70%),
-        #edf3f8;
-      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(7, 54, 90, 0.08);
+      border-radius: 50%;
+      background: #ffffff;
+      color: #6d7d90;
+      box-shadow: 0 14px 28px rgba(7, 24, 39, 0.08);
+    }
+
+    .detail-favorite svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .detail-visual {
+      display: grid;
+      place-items: center;
+      min-height: 320px;
+      padding: 14px 20px 8px;
     }
 
     .detail-image {
-      width: 190px;
-      height: 190px;
+      width: min(100%, 360px);
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 22px 24px rgba(7, 24, 39, 0.16));
+    }
+
+    .detail-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding-bottom: 4px;
+    }
+
+    .detail-dots span {
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
-      color: var(--blue);
-      font-size: 60px;
-      background: #ffffff;
-      box-shadow: var(--shadow-sm);
+      background: #cbd5df;
+    }
+
+    .detail-dots span.active {
+      background: var(--orange);
     }
 
     .detail-body {
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      background: #ffffff;
-      padding: 32px;
-      box-shadow: var(--shadow-sm);
+      padding: 18px 18px 20px;
     }
 
-    .badge {
-      display: inline-flex;
-      min-height: 28px;
-      align-items: center;
-      border-radius: 999px;
-      background: rgba(255, 106, 0, 0.1);
-      color: var(--orange);
-      padding: 0 11px;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+    .detail-topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
     }
 
     .detail-body h1 {
-      margin-top: 12px;
       font-family: var(--display);
-      font-size: clamp(42px, 5vw, 62px);
-      line-height: 0.95;
+      font-size: clamp(34px, 4vw, 48px);
+      line-height: 0.98;
     }
 
-    .specs {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin: 22px 0;
-    }
-
-    .spec {
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--bg);
-      padding: 14px;
-    }
-
-    .spec span {
-      display: block;
-      color: var(--soft);
-      font-size: 11px;
+    .stock-pill {
+      min-height: 34px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 999px;
+      background: #eefaf1;
+      color: #1d9b4b;
+      padding: 0 14px;
+      font-size: 15px;
       font-weight: 800;
-      letter-spacing: 0.1em;
+      white-space: nowrap;
+    }
+
+    .stock-pill::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .oem-chip {
+      display: inline-flex;
+      min-height: 30px;
+      align-items: center;
+      margin-top: 12px;
+      border-radius: 999px;
+      background: #edf3fb;
+      color: #557199;
+      padding: 0 12px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
     }
 
-    .spec strong {
-      display: block;
-      margin-top: 4px;
+    .detail-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+      margin-top: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(7, 54, 90, 0.1);
+    }
+
+    .brand-chip {
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      border: 2px solid rgba(7, 54, 90, 0.2);
+      border-radius: 12px;
+      background: #ffffff;
+      color: var(--blue);
+      padding: 0 12px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .meta-point {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
       font-size: 15px;
-      line-height: 1.3;
+      font-weight: 600;
+    }
+
+    .meta-point svg {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+      color: var(--orange);
+    }
+
+    .detail-section {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(7, 54, 90, 0.1);
+    }
+
+    .detail-section:last-of-type {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .detail-section h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .compat-grid,
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 18px;
+    }
+
+    .compat-item,
+    .spec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .compat-item svg,
+    .spec-item::before {
+      flex: 0 0 auto;
+      color: #71849a;
+    }
+
+    .compat-item svg {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+    }
+
+    .spec-item::before {
+      content: "•";
+      font-size: 18px;
+      line-height: 1;
+      margin-top: -1px;
     }
 
     .desc {
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: var(--bg);
-      padding: 18px;
       color: var(--muted);
       font-size: 16px;
-      line-height: 1.65;
+      line-height: 1.6;
     }
 
     .actions {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .detail-primary-btn,
+    .detail-secondary-btn,
+    .detail-note-btn {
+      min-height: 54px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border-radius: 16px;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .detail-primary-btn {
+      border: 0;
+      background: linear-gradient(180deg, #ff7b1f, var(--orange));
+      color: #ffffff;
+      box-shadow: 0 16px 28px rgba(255, 106, 0, 0.22);
+    }
+
+    .detail-secondary-row {
+      display: grid;
+      grid-template-columns: 1fr 160px;
+      gap: 12px;
+    }
+
+    .detail-secondary-btn {
+      border: 2px solid rgba(255, 106, 0, 0.48);
+      background: #ffffff;
+      color: var(--orange);
+    }
+
+    .detail-note-btn {
+      border: 1px solid rgba(7, 54, 90, 0.12);
+      background: #fbfcfe;
+      color: #6a7890;
+      font-size: 14px;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    .detail-primary-btn svg,
+    .detail-secondary-btn svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+
+    .detail-trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
       margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(7, 54, 90, 0.1);
+    }
+
+    .detail-trust-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--blue);
+    }
+
+    .detail-trust-item svg {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 auto;
+      color: #516b8e;
+      margin-top: 2px;
+    }
+
+    .detail-trust-item strong {
+      display: block;
+      font-size: 14px;
+      line-height: 1.15;
+    }
+
+    .detail-trust-item span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.25;
     }
 
     .brands-grid {
@@ -1900,8 +2667,106 @@
         font-size: 16px;
       }
 
+      .hero-point {
+        font-size: 15px;
+      }
+
       .toolbar {
         grid-template-columns: 1fr;
+      }
+
+      .category-breadcrumb {
+        gap: 6px;
+        font-size: 12px;
+        margin-bottom: 14px;
+      }
+
+      .catalog-hero {
+        border-radius: 22px;
+        padding: 22px 18px 18px;
+        background-size: auto, 30px 30px, 30px 30px;
+      }
+
+      .category-overview-hero {
+        border-radius: 22px;
+        padding: 22px 18px 18px;
+        background-size: auto, 30px 30px, 30px 30px;
+      }
+
+      .category-overview-hero h1 {
+        font-size: 34px;
+      }
+
+      .category-overview-hero p {
+        font-size: 14px;
+        margin-top: 10px;
+      }
+
+      .category-overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .category-overview-card {
+        border-radius: 18px;
+        padding: 12px;
+        gap: 10px;
+      }
+
+      .category-overview-card .cat-visual {
+        height: 92px;
+      }
+
+      .category-overview-card h3 {
+        font-size: 22px;
+      }
+
+      .category-overview-card p {
+        font-size: 12px;
+        min-height: 52px;
+      }
+
+      .catalog-title h1 {
+        font-size: 34px;
+      }
+
+      .catalog-title p {
+        font-size: 14px;
+        margin-top: 10px;
+      }
+
+      .catalog-toolbar {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      .catalog-filter-btn,
+      .catalog-sort {
+        min-height: 48px;
+        border-radius: 15px;
+        font-size: 14px;
+        padding-inline: 14px;
+      }
+
+      .catalog-filter-badge {
+        min-width: 20px;
+        height: 20px;
+        font-size: 11px;
+      }
+
+      .catalog-subbar {
+        margin-top: 2px;
+      }
+
+      .catalog-count {
+        font-size: 15px;
+      }
+
+      .catalog-view-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
       }
 
       .search-page-wrap {
@@ -1914,6 +2779,7 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         max-width: none;
         gap: 8px;
+        grid-row: 5;
       }
 
       .hero-cta {
@@ -1923,6 +2789,7 @@
       }
 
       .hero-visual-card {
+        grid-row: 6;
         min-height: 270px;
       }
 
@@ -1942,10 +2809,24 @@
 
       .hero-brand-panel {
         grid-column: auto;
-        grid-row: auto;
+        grid-row: 7;
         width: 100%;
         margin: -10px 0 0;
         padding: 14px;
+      }
+
+      .hero-mode-switch {
+        grid-row: 4;
+        gap: 6px;
+        margin-top: 14px;
+        padding: 8px;
+        border-radius: 28px;
+      }
+
+      .hero-mode-btn {
+        min-height: 60px;
+        border-radius: 22px;
+        font-size: 14px;
       }
 
       .hero-brand-list {
@@ -1990,6 +2871,41 @@
         grid-template-columns: 1fr;
       }
 
+      .category-grid {
+        gap: 12px;
+      }
+
+      .catalog-card {
+        grid-template-rows: 132px auto auto auto auto;
+        gap: 8px;
+        border-radius: 18px;
+        padding: 10px;
+      }
+
+      .catalog-card h3 {
+        font-size: 22px;
+      }
+
+      .catalog-oem {
+        font-size: 11px;
+      }
+
+      .catalog-desc {
+        min-height: 54px;
+        font-size: 12px;
+      }
+
+      .catalog-brand {
+        min-height: 26px;
+        padding: 0 10px;
+        font-size: 11px;
+      }
+
+      .catalog-enquire {
+        min-height: 36px;
+        font-size: 13px;
+      }
+
       .contact-band {
         padding: 28px 20px;
         border-radius: 18px;
@@ -2018,12 +2934,67 @@
         text-align: right;
       }
 
-      .detail-body {
-        padding: 22px;
+      .detail-sheet {
+        border-radius: 24px;
       }
 
       .detail-hero {
-        min-height: 300px;
+        padding: 16px 16px 12px;
+        min-height: 0;
+        background-size: auto, 28px 28px, 28px 28px;
+      }
+
+      .detail-favorite {
+        top: 34px;
+        right: 16px;
+        width: 46px;
+        height: 46px;
+      }
+
+      .detail-visual {
+        min-height: 250px;
+        padding-inline: 10px;
+      }
+
+      .detail-image {
+        width: min(100%, 300px);
+      }
+
+      .detail-body {
+        padding: 16px;
+      }
+
+      .detail-body h1 {
+        font-size: 34px;
+      }
+
+      .detail-topbar {
+        align-items: flex-start;
+      }
+
+      .stock-pill {
+        min-height: 30px;
+        padding-inline: 12px;
+        font-size: 13px;
+      }
+
+      .detail-meta-row {
+        gap: 10px 14px;
+      }
+
+      .meta-point {
+        font-size: 13px;
+      }
+
+      .compat-grid,
+      .spec-grid,
+      .detail-secondary-row,
+      .detail-trust-row {
+        grid-template-columns: 1fr;
+      }
+
+      .detail-section {
+        padding: 16px 0;
       }
 
       .vehicle-range-visual {
@@ -2066,6 +3037,137 @@
 
       .hero-title {
         font-size: 42px;
+      }
+
+      .hero-point {
+        gap: 10px;
+        font-size: 14px;
+      }
+
+      .hero-point-badge {
+        width: 24px;
+        height: 24px;
+      }
+
+      .hero-mode-btn {
+        min-height: 54px;
+        gap: 8px;
+        font-size: 13px;
+      }
+
+      .hero-mode-btn svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .page-shell {
+        padding-top: 34px;
+        padding-bottom: 34px;
+      }
+
+      .catalog-hero {
+        padding: 18px 14px 14px;
+      }
+
+      .category-overview-hero {
+        padding: 18px 14px 14px;
+      }
+
+      .category-overview-hero h1 {
+        font-size: 30px;
+      }
+
+      .category-overview-grid {
+        gap: 10px;
+      }
+
+      .category-overview-card {
+        border-radius: 16px;
+        padding: 10px;
+      }
+
+      .category-overview-card .cat-visual {
+        height: 80px;
+      }
+
+      .category-overview-card h3 {
+        font-size: 18px;
+      }
+
+      .category-overview-card p {
+        font-size: 11px;
+        min-height: 46px;
+      }
+
+      .catalog-title h1 {
+        font-size: 30px;
+      }
+
+      .catalog-toolbar {
+        gap: 8px;
+      }
+
+      .category-grid {
+        gap: 10px;
+      }
+
+      .catalog-card {
+        grid-template-rows: 116px auto auto auto auto;
+        border-radius: 16px;
+        padding: 9px;
+      }
+
+      .catalog-card h3 {
+        font-size: 18px;
+      }
+
+      .catalog-desc {
+        min-height: 48px;
+        font-size: 11px;
+      }
+
+      .catalog-enquire {
+        min-height: 34px;
+        font-size: 12px;
+      }
+
+      .detail-back {
+        font-size: 14px;
+      }
+
+      .detail-visual {
+        min-height: 210px;
+      }
+
+      .detail-body h1 {
+        font-size: 28px;
+      }
+
+      .oem-chip {
+        font-size: 12px;
+      }
+
+      .brand-chip,
+      .meta-point,
+      .compat-item,
+      .spec-item,
+      .desc {
+        font-size: 12px;
+      }
+
+      .detail-primary-btn,
+      .detail-secondary-btn,
+      .detail-note-btn {
+        min-height: 48px;
+        font-size: 14px;
+      }
+
+      .detail-trust-item strong {
+        font-size: 13px;
+      }
+
+      .detail-trust-item span {
+        font-size: 12px;
       }
 
       .hero-cta {
@@ -2128,15 +3230,15 @@
 
         <nav class="desktop-nav" aria-label="Primary navigation">
           <button class="nav-link active" data-page="home" type="button" onclick="goHome()">Home</button>
-          <button class="nav-link" data-page="category" type="button" onclick="openCategoryPage()">Products</button>
-          <button class="nav-link" data-page="vehicle" type="button" onclick="openVehiclePage()">Search by Vehicle</button>
+          <button class="nav-link" data-page="categories" type="button" onclick="openCategoriesPage()">Products</button>
+          <button class="nav-link" data-page="vehicle" data-nav-role="explore" type="button" onclick="openVehiclePage()">Search by Vehicle</button>
           <button class="nav-link" data-page="brands" type="button" onclick="showPage('brands')">Brands</button>
           <button class="nav-link" data-page="contact" type="button" onclick="showPage('contact')">Contact</button>
         </nav>
 
         <div class="header-actions">
-          <button class="btn btn-secondary" type="button" onclick="showPage('search')">Search Parts</button>
-          <button class="btn btn-primary" type="button" onclick="showPage('contact')">Get Quote</button>
+          <button class="btn btn-secondary" data-nav-role="search" type="button" onclick="showPage('search')">Search Parts</button>
+          <button class="btn btn-primary" data-nav-role="quote" type="button" onclick="showPage('contact')">Get Quote</button>
           <button class="icon-btn" type="button" onclick="setMobileNav(true)" aria-label="Open menu" aria-expanded="false">
             <span></span>
           </button>
@@ -2151,20 +3253,20 @@
           <span class="brand-mark">SV</span>
           <span>
             <span class="brand-name">SV Enterprises</span>
-            <span class="brand-sub">Auto Parts Bangalore</span>
+            <span class="brand-sub" id="mobile-brand-sub">Auto Parts Bangalore</span>
           </span>
         </span>
         <button class="close-btn" type="button" onclick="setMobileNav(false)" aria-label="Close menu">&times;</button>
       </div>
       <div class="mobile-nav-list">
         <button class="mobile-link active" data-page="home" type="button" onclick="goHome()">Home</button>
-        <button class="mobile-link" data-page="category" type="button" onclick="openCategoryPage()">Products</button>
-        <button class="mobile-link" data-page="vehicle" type="button" onclick="openVehiclePage()">Search by Vehicle</button>
+        <button class="mobile-link" data-page="categories" type="button" onclick="openCategoriesPage()">Products</button>
+        <button class="mobile-link" data-page="vehicle" data-nav-role="explore" type="button" onclick="openVehiclePage()">Search by Vehicle</button>
         <button class="mobile-link" data-page="brands" type="button" onclick="showPage('brands')">Brands</button>
         <button class="mobile-link" data-page="search" type="button" onclick="showPage('search')">Search</button>
         <button class="mobile-link" data-page="contact" type="button" onclick="showPage('contact')">Contact</button>
       </div>
-      <button class="btn btn-primary mobile-cta" type="button" onclick="showPage('contact')">Get Quote</button>
+      <button class="btn btn-primary mobile-cta" data-nav-role="quote" type="button" onclick="showPage('contact')">Get Quote</button>
     </aside>
 
     <main>
@@ -2172,14 +3274,15 @@
         <div class="hero">
           <div class="container hero-grid">
             <div class="hero-content">
-              <h1 class="hero-title">Automobile spare parts, <span>ready to source.</span></h1>
-              <p class="hero-copy">Trusted Bangalore supplier for car, commercial, tractor, construction, forklift, and two-wheeler parts. Search by OEM number, product code, vehicle, category, or brand.</p>
+              <h1 class="hero-title" id="hero-title">Automobile spare parts, <span>ready to source.</span></h1>
+              <p class="hero-copy" id="hero-copy">Trusted Bangalore supplier for car, commercial, tractor, construction, forklift, and two-wheeler parts. Search by OEM number, product code, vehicle, category, or brand.</p>
+              <div class="hero-points" id="hero-points" aria-label="Business highlights"></div>
               <div class="hero-actions" aria-label="Hero actions">
                 <button class="hero-cta primary" type="button" onclick="showPage('search')">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
                   <span>Search Parts</span>
                 </button>
-                <button class="hero-cta secondary" type="button" onclick="openCategoryPage()">
+                <button class="hero-cta secondary" type="button" onclick="openCategoriesPage()">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="6" height="6" rx="1.5"></rect><rect x="14" y="4" width="6" height="6" rx="1.5"></rect><rect x="4" y="14" width="6" height="6" rx="1.5"></rect><rect x="14" y="14" width="6" height="6" rx="1.5"></rect></svg>
                   <span>Browse by Category</span>
                 </button>
@@ -2191,40 +3294,17 @@
               </div>
               <div class="hero-brand-panel" aria-label="SV Enterprises brands">
                 <div class="hero-brand-label">Our Brands</div>
-                <div class="hero-brand-list">
-                  <span class="hero-brand-pill">Annabond</span>
-                  <span class="hero-brand-pill">Ceekay</span>
-                  <span class="hero-brand-pill">Delphi</span>
-                  <span class="hero-brand-pill">Elofic</span>
-                  <span class="hero-brand-pill">Gabriel</span>
-                  <span class="hero-brand-pill">Gates</span>
-                  <span class="hero-brand-pill">Hella</span>
-                  <span class="hero-brand-pill">Hi-Q+</span>
-                  <span class="hero-brand-pill">Hilux</span>
-                  <span class="hero-brand-pill">Motherson</span>
-                  <span class="hero-brand-pill">NGK</span>
-                  <span class="hero-brand-pill">OSRAM</span>
-                  <span class="hero-brand-pill">Starke</span>
-                  <span class="hero-brand-pill">Texpin</span>
-                  <span class="hero-brand-pill">Varroc</span>
-                  <span class="hero-brand-pill">Wurth</span>
-                  <span class="hero-brand-pill">Annabond</span>
-                  <span class="hero-brand-pill">Ceekay</span>
-                  <span class="hero-brand-pill">Delphi</span>
-                  <span class="hero-brand-pill">Elofic</span>
-                  <span class="hero-brand-pill">Gabriel</span>
-                  <span class="hero-brand-pill">Gates</span>
-                  <span class="hero-brand-pill">Hella</span>
-                  <span class="hero-brand-pill">Hi-Q+</span>
-                  <span class="hero-brand-pill">Hilux</span>
-                  <span class="hero-brand-pill">Motherson</span>
-                  <span class="hero-brand-pill">NGK</span>
-                  <span class="hero-brand-pill">OSRAM</span>
-                  <span class="hero-brand-pill">Starke</span>
-                  <span class="hero-brand-pill">Texpin</span>
-                  <span class="hero-brand-pill">Varroc</span>
-                  <span class="hero-brand-pill">Wurth</span>
-                </div>
+                <div class="hero-brand-list" id="hero-brand-list"></div>
+              </div>
+              <div class="hero-mode-switch" aria-label="Choose product type">
+                <button class="hero-mode-btn active" id="mode-automobile" type="button" onclick="setHomeMode('automobile')">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 16V9l2-3h10l2 3v7"></path><path d="M7 16h10"></path><path d="M6 13h12"></path><circle cx="7.5" cy="17.5" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="16.5" cy="17.5" r="1.5" fill="currentColor" stroke="none"></circle></svg>
+                  <span>Automobile Products</span>
+                </button>
+                <button class="hero-mode-btn" id="mode-industrial" type="button" onclick="setHomeMode('industrial')">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"></path><path d="M5 21V8l7-4v17"></path><path d="M12 21v-8l7-3v11"></path><path d="M8 10h1"></path><path d="M8 13h1"></path><path d="M8 16h1"></path><path d="M15 14h1"></path><path d="M15 17h1"></path></svg>
+                  <span>Industrial Products</span>
+                </button>
               </div>
             </div>
           </div>
@@ -2234,60 +3314,11 @@
           <div class="container">
             <div class="section-head category-section-head">
               <div>
-                <h2 class="section-title">Search by <span>Category</span></h2>
+                <h2 class="section-title" id="home-category-title">Search by <span>Category</span></h2>
               </div>
-              <button class="text-link" type="button" onclick="openCategoryPage()">View all</button>
+              <button class="text-link" type="button" onclick="openCategoriesPage()">View all</button>
             </div>
-            <div class="card-grid">
-              <button class="card" type="button" onclick="openCategoryPage('Engine Parts')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Engine parts"></div>
-                <h3>Engine Parts</h3>
-                <p>Pistons, gaskets, valves, belts, filters and service kits.</p>
-                <div class="count">420+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Brake Parts')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Brake parts"></div>
-                <h3>Brake Parts</h3>
-                <p>Pads, discs, drums, shoes, boosters and calipers.</p>
-                <div class="count">280+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Suspension')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Suspension parts"></div>
-                <h3>Suspension</h3>
-                <p>Shocks, springs, bushings, link rods and control arms.</p>
-                <div class="count">310+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Electrical')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Electrical parts"></div>
-                <h3>Electrical</h3>
-                <p>Sensors, relays, switches, alternators and wiring parts.</p>
-                <div class="count">560+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Filters')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Filters"></div>
-                <h3>Filters</h3>
-                <p>Air, oil, fuel, cabin and hydraulic filters.</p>
-                <div class="count">190+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Transmission')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Transmission parts"></div>
-                <h3>Transmission</h3>
-                <p>Clutch, gearbox, axle, CV joints and mounts.</p>
-                <div class="count">240+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Cooling')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Cooling parts"></div>
-                <h3>Cooling</h3>
-                <p>Radiators, fans, hoses, tanks and thermostats.</p>
-                <div class="count">175+ Parts</div>
-              </button>
-              <button class="card" type="button" onclick="openCategoryPage('Body Parts')">
-                <div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Body parts"></div>
-                <h3>Body Parts</h3>
-                <p>Mirrors, lamps, panels, handles and exterior trims.</p>
-                <div class="count">360+ Parts</div>
-              </button>
-            </div>
+            <div class="card-grid" id="home-category-grid"></div>
           </div>
         </section>
 
@@ -2295,18 +3326,12 @@
           <div class="container">
             <div class="section-head">
               <div>
-                <div class="kicker">Manufacturers</div>
-                <h2 class="section-title">Top Brands</h2>
+                <div class="kicker" id="home-brands-kicker">Manufacturers</div>
+                <h2 class="section-title" id="home-brands-title">Top Brands</h2>
               </div>
               <button class="text-link" type="button" onclick="showPage('brands')">View all</button>
             </div>
-            <div class="brand-strip">
-              <div class="brand-pill"><div class="logo-round">BSH</div><span>Bosch</span></div>
-              <div class="brand-pill"><div class="logo-round">DNS</div><span>Denso</span></div>
-              <div class="brand-pill"><div class="logo-round">TYT</div><span>Toyota</span></div>
-              <div class="brand-pill"><div class="logo-round">VLO</div><span>Valeo</span></div>
-              <div class="brand-pill"><div class="logo-round">NGK</div><span>NGK</span></div>
-            </div>
+            <div class="brand-strip" id="home-brand-strip"></div>
           </div>
         </section>
 
@@ -2315,38 +3340,10 @@
             <div class="section-head">
               <div>
                 <div class="kicker">Popular</div>
-                <h2 class="section-title">Featured Parts</h2>
+                <h2 class="section-title" id="home-featured-title">Featured Parts</h2>
               </div>
             </div>
-            <div class="product-strip">
-              <button class="product-tile" type="button" onclick="showPage('product')">
-                <div class="product-img">BRK</div>
-                <div class="product-body">
-                  <h3>Front Brake Disc</h3>
-                  <div class="meta">OEM: 43512-0K080</div>
-                  <div class="brand-text">Bosch</div>
-                  <span class="mini-btn">Enquire</span>
-                </div>
-              </button>
-              <button class="product-tile" type="button" onclick="showPage('product')">
-                <div class="product-img">O2</div>
-                <div class="product-body">
-                  <h3>O2 Sensor</h3>
-                  <div class="meta">OEM: 89467-30030</div>
-                  <div class="brand-text">Denso</div>
-                  <span class="mini-btn">Enquire</span>
-                </div>
-              </button>
-              <button class="product-tile" type="button" onclick="showPage('product')">
-                <div class="product-img">SHK</div>
-                <div class="product-body">
-                  <h3>Shock Absorber</h3>
-                  <div class="meta">OEM: 48510-09N20</div>
-                  <div class="brand-text">KYB</div>
-                  <span class="mini-btn">Enquire</span>
-                </div>
-              </button>
-            </div>
+            <div class="product-strip" id="home-featured-grid"></div>
           </div>
         </section>
 
@@ -2354,16 +3351,11 @@
           <div class="container">
             <div class="section-head">
               <div>
-                <div class="kicker">Why Us</div>
-                <h2 class="section-title">Our Advantage</h2>
+                <div class="kicker" id="home-advantage-kicker">Why Us</div>
+                <h2 class="section-title" id="home-advantage-title">Our Advantage</h2>
               </div>
             </div>
-            <div class="advantage-grid">
-              <div class="card advantage-card"><div class="cat-icon">OK</div><h3>OEM and Genuine</h3><p>Authentic parts from trusted manufacturers and reliable aftermarket lines.</p></div>
-              <div class="card advantage-card"><div class="cat-icon">24</div><h3>Fast Response</h3><p>Quick enquiry replies for urgent workshop and fleet requirements.</p></div>
-              <div class="card advantage-card"><div class="cat-icon">ST</div><h3>Wide Stock</h3><p>Parts across common vehicle, equipment, and service categories.</p></div>
-              <div class="card advantage-card"><div class="cat-icon">ID</div><h3>OEM Search</h3><p>Find parts by OEM number, part code, brand, vehicle, or system.</p></div>
-            </div>
+            <div class="advantage-grid" id="home-advantage-grid"></div>
           </div>
         </section>
 
@@ -2372,14 +3364,10 @@
             <div class="contact-band">
               <div class="contact-band-grid">
                 <div>
-                  <h2>Need a part?</h2>
-                  <p>Send your enquiry by WhatsApp, call, or email. We will help identify the right spare and respond fast.</p>
+                  <h2 id="home-contact-title">Need a part?</h2>
+                  <p id="home-contact-copy">Send your enquiry by WhatsApp, call, or email. We will help identify the right spare and respond fast.</p>
                 </div>
-                <div class="contact-list">
-                  <div class="contact-row"><div class="contact-icon">WA</div><div><small>WhatsApp</small><strong>+91 98765 43210</strong></div></div>
-                  <div class="contact-row"><div class="contact-icon">PH</div><div><small>Call Us</small><strong>+91 80 2345 6789</strong></div></div>
-                  <div class="contact-row"><div class="contact-icon">EM</div><div><small>Email</small><strong>info@sventerprises.in</strong></div></div>
-                </div>
+                <div class="contact-list" id="home-contact-list"></div>
               </div>
             </div>
           </div>
@@ -2388,38 +3376,75 @@
 
       <section class="page" id="page-category">
         <div class="container page-shell">
-          <div class="page-title-block">
-            <h1 id="category-heading">All Categories</h1>
-            <p>Browse automobile spare parts by category, brand, availability, vehicle, and part type.</p>
+          <div class="category-catalog">
+            <nav class="category-breadcrumb" aria-label="Breadcrumb">
+              <button type="button" onclick="goHome()">Home</button>
+              <span aria-hidden="true">></span>
+              <button type="button" onclick="openCategoriesPage()">Categories</button>
+              <span aria-hidden="true">></span>
+              <span id="category-breadcrumb-current">Brake Parts</span>
+            </nav>
+
+            <div class="catalog-hero">
+              <div class="catalog-title">
+                <h1 id="category-heading">Brake Parts</h1>
+                <p id="category-copy">High quality brake components for cars, SUVs, MUVs and commercial vehicles.</p>
+              </div>
+
+              <div class="catalog-toolbar">
+                <button class="catalog-filter-btn" type="button" onclick="openFilterSheet()">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16l-6 7v5l-4 2v-7z"></path></svg>
+                  <span>Filter</span>
+                  <span class="catalog-filter-badge" id="catalog-filter-count">2</span>
+                </button>
+
+                <select class="catalog-sort" id="catalog-sort" aria-label="Sort products">
+                  <option value="popular">Sort by: Popular</option>
+                  <option value="name">Sort by: Name</option>
+                  <option value="oem">Sort by: OEM Number</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="chip-row" id="category-chip-row" aria-label="Category shortcuts"></div>
+
+            <div class="selected-filters" id="selected-filters">
+              <div class="selected-filter-head"><span>Selected filters</span><button type="button" onclick="resetFilterSelections()">Clear</button></div>
+              <div class="selected-filter-list" id="selected-filter-list"></div>
+            </div>
+
+            <div class="catalog-subbar">
+              <div class="catalog-count" id="category-product-count">24 products found</div>
+              <div class="catalog-view-toggle" aria-label="View mode">
+                <button class="catalog-view-btn active" type="button" aria-label="Grid view">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="1.6"></rect><rect x="13" y="4" width="7" height="7" rx="1.6"></rect><rect x="4" y="13" width="7" height="7" rx="1.6"></rect><rect x="13" y="13" width="7" height="7" rx="1.6"></rect></svg>
+                </button>
+                <button class="catalog-view-btn" type="button" aria-label="List view">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6h11"></path><path d="M9 12h11"></path><path d="M9 18h11"></path><circle cx="5" cy="6" r="1.3" fill="currentColor" stroke="none"></circle><circle cx="5" cy="12" r="1.3" fill="currentColor" stroke="none"></circle><circle cx="5" cy="18" r="1.3" fill="currentColor" stroke="none"></circle></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="category-grid" id="category-product-grid"></div>
           </div>
-          <div class="toolbar">
-            <label class="search-field" aria-label="Search categories">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-              <input type="search" placeholder="Search OEM, part, brand" />
-            </label>
-            <button class="btn btn-primary" type="button" onclick="openFilterSheet()">Filter Parts</button>
-          </div>
-          <div class="chip-row" aria-label="Category shortcuts">
-            <button class="quick-chip active" data-category="All" onclick="openCategoryPage()" type="button">All</button>
-            <button class="quick-chip" data-category="Engine Parts" onclick="openCategoryPage('Engine Parts')" type="button">Engine</button>
-            <button class="quick-chip" data-category="Brake Parts" onclick="openCategoryPage('Brake Parts')" type="button">Brake</button>
-            <button class="quick-chip" data-category="Suspension" onclick="openCategoryPage('Suspension')" type="button">Suspension</button>
-            <button class="quick-chip" data-category="Electrical" onclick="openCategoryPage('Electrical')" type="button">Electrical</button>
-            <button class="quick-chip" data-category="Filters" onclick="openCategoryPage('Filters')" type="button">Filters</button>
-          </div>
-          <div class="selected-filters" id="selected-filters">
-            <div class="selected-filter-head"><span>Selected filters</span><button type="button" onclick="resetFilterSelections()">Clear</button></div>
-            <div class="selected-filter-list" id="selected-filter-list"></div>
-          </div>
-          <div class="category-grid">
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Engine parts"></div><h3>Engine Parts</h3><p>Pistons, gaskets, valves, belts and service kits.</p><div class="count">420+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Brake parts"></div><h3>Brake Parts</h3><p>Pads, discs, drums, shoes, boosters and calipers.</p><div class="count">280+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Suspension parts"></div><h3>Suspension</h3><p>Shocks, arms, bushings, springs and link rods.</p><div class="count">310+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Electrical parts"></div><h3>Electrical</h3><p>Sensors, relays, switches, alternators and wiring.</p><div class="count">560+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Filters"></div><h3>Filters</h3><p>Air, oil, fuel, cabin and hydraulic filters.</p><div class="count">190+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Transmission"></div><h3>Transmission</h3><p>Clutch, gearbox, axle, CV joints and mounts.</p><div class="count">240+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Cooling parts"></div><h3>Cooling</h3><p>Radiators, fans, hoses, tanks and thermostats.</p><div class="count">175+ Parts</div></button>
-            <button class="category-card" type="button" onclick="showPage('product')"><div class="cat-visual"><img src="assets/brake-disc-card.svg" alt="Body parts"></div><h3>Body Parts</h3><p>Mirrors, lamps, panels, handles and exterior trims.</p><div class="count">360+ Parts</div></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-categories">
+        <div class="container page-shell">
+          <div class="category-overview-shell">
+            <div class="category-breadcrumb" aria-label="Breadcrumb">
+              <button type="button" onclick="goHome()">Home</button>
+              <span aria-hidden="true">></span>
+              <span>Categories</span>
+            </div>
+
+            <div class="category-overview-hero">
+            <h1 id="categories-overview-title">Browse All Categories</h1>
+            <p id="categories-overview-copy">Explore the main spare parts categories we supply in Bangalore for workshops, retailers, fleet operators and wholesale buyers.</p>
+            </div>
+
+            <div class="category-overview-grid" id="category-overview-grid"></div>
           </div>
         </div>
       </section>
@@ -2427,10 +3452,10 @@
       <section class="page" id="page-vehicle">
         <div class="container page-shell">
           <div class="page-title-block">
-            <h1>Search by Vehicle</h1>
-            <p>Select a vehicle segment to find compatible spare parts faster.</p>
+            <h1 id="vehicle-page-title">Search by Vehicle</h1>
+            <p id="vehicle-page-copy">Select a vehicle segment to find compatible spare parts faster.</p>
           </div>
-          <div class="vehicle-type-list">
+          <div class="vehicle-type-list" id="vehicle-type-list">
             <button class="vehicle-type-card" type="button" onclick="openVehicleDetail('tractors')"><span class="vehicle-type-icon"><svg viewBox="0 0 48 48"><path d="M9 27V15h7l5 12"></path><path d="M21 27h14l-3-9h-8"></path><path d="M26 18v-6h7v6"></path><circle cx="13" cy="32" r="6"></circle><circle cx="34" cy="32" r="5"></circle><path d="M8 32h-4M19 32h9M39 32h5M13 26v-6M13 20h-5"></path></svg></span><span><strong>Tractors</strong><small>Clutch, filters, hydraulics, lights, and service parts.</small></span></button>
             <button class="vehicle-type-card" type="button" onclick="openVehicleDetail('bus-trailers')"><span class="vehicle-type-icon"><svg viewBox="0 0 48 48"><rect x="5" y="13" width="32" height="18" rx="3"></rect><path d="M37 20h5v11h-5M10 18h7M20 18h7M30 18h4M9 31v5M34 31v5M12 36h20"></path><circle cx="13" cy="36" r="3"></circle><circle cx="34" cy="36" r="3"></circle></svg></span><span><strong>Bus and Trailers</strong><small>Brake, suspension, lamps, body, and heavy-duty spares.</small></span></button>
             <button class="vehicle-type-card" type="button" onclick="openVehicleDetail('construction')"><span class="vehicle-type-icon"><svg viewBox="0 0 48 48"><path d="M7 32h16V18h-8L7 32Z"></path><path d="M23 32h10l8-11M16 18V7M16 7h11M27 7l-6 11"></path><path d="M8 32v5h30v-5"></path><circle cx="14" cy="37" r="4"></circle><circle cx="31" cy="37" r="4"></circle></svg></span><span><strong>Construction</strong><small>Excavator, loader, backhoe and site equipment spares.</small></span></button>
@@ -2445,8 +3470,8 @@
         <div class="container page-shell">
           <div class="vehicle-range-grid">
             <div>
-              <button class="range-back" type="button" onclick="openVehiclePage()">Back to vehicles</button>
-              <div class="kicker">Product Range For</div>
+              <button class="range-back" id="vehicle-detail-back" type="button" onclick="openVehiclePage()">Back to vehicles</button>
+              <div class="kicker" id="vehicle-detail-kicker">Product Range For</div>
               <div class="page-title-block">
                 <h1 id="vehicle-detail-title">Construction Vehicles</h1>
                 <p id="vehicle-detail-copy">Explore high-demand parts by system and application.</p>
@@ -2463,22 +3488,67 @@
       <section class="page" id="page-product">
         <div class="container page-shell">
           <div class="detail-grid">
-            <div class="detail-hero"><div class="detail-image">BRK</div></div>
-            <div class="detail-body">
-              <span class="badge">Bosch</span>
-              <h1>Front Brake Disc Rotor</h1>
-              <div class="specs">
-                <div class="spec"><span>Part Name</span><strong>Front Brake Disc Rotor</strong></div>
-                <div class="spec"><span>OEM No</span><strong>43512-0K080</strong></div>
-                <div class="spec"><span>Code</span><strong>BRK-D-001</strong></div>
-                <div class="spec"><span>Compatible</span><strong>Toyota Fortuner, Innova, Hi-Lux</strong></div>
-                <div class="spec"><span>Status</span><strong>In Stock</strong></div>
-                <div class="spec"><span>Type</span><strong>OEM Specification</strong></div>
+            <div class="detail-sheet">
+              <div class="detail-hero">
+                <button class="detail-back" type="button" onclick="openCategoryPage(currentCategory)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg>
+                  <span id="detail-back-label">Back to Brake Parts</span>
+                </button>
+                <button class="detail-favorite" type="button" aria-label="Save product">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 21-1.45-1.32C5.4 15.06 2 11.97 2 8.2 2 5.12 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.12 22 8.2c0 3.77-3.4 6.86-8.55 11.49Z"></path></svg>
+                </button>
+                <div class="detail-visual">
+                  <img class="detail-image" id="detail-image" src="assets/brake-disc-card.svg" alt="Brake Disc Rotor Front">
+                </div>
+                <div class="detail-dots" aria-label="Product gallery">
+                  <span class="active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
               </div>
-              <div class="desc">Premium vented front brake disc rotor manufactured to OEM specifications for reliable braking, stable heat dissipation, and workshop-ready fitment.</div>
-              <div class="actions">
-                <button class="btn btn-primary" type="button" onclick="showPage('contact')">WhatsApp Enquiry</button>
-                <button class="btn btn-secondary" type="button" onclick="showPage('contact')">Call Now</button>
+
+              <div class="detail-body">
+                <div class="detail-topbar">
+                  <h1 id="detail-title">Brake Disc Rotor (Front)</h1>
+                  <span class="stock-pill" id="detail-stock">In Stock</span>
+                </div>
+
+                <div class="oem-chip" id="detail-oem">OEM: 51712M68K00</div>
+
+                <div class="detail-meta-row" id="detail-meta-row"></div>
+
+                <div class="detail-section">
+                  <h2 id="detail-compat-title">Compatible With</h2>
+                  <div class="compat-grid" id="detail-compat-grid"></div>
+                </div>
+
+                <div class="detail-section">
+                  <h2 id="detail-spec-title">Technical Specs</h2>
+                  <div class="spec-grid" id="detail-spec-grid"></div>
+                </div>
+
+                <div class="detail-section">
+                  <h2 id="detail-description-title">Product Description</h2>
+                  <div class="desc" id="detail-description">High performance ventilated brake disc rotor for front axle. Precision machined for smooth braking, reduced heat build-up and longer life. Manufactured to OEM standards for perfect fit and safety.</div>
+                </div>
+
+                <div class="actions">
+                  <button class="detail-primary-btn" type="button" onclick="showPage('contact')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11.5A8.5 8.5 0 0 1 7.53 19l-3.53 1 1.04-3.38A8.5 8.5 0 1 1 20 11.5Z"></path><path d="M8.5 9.5c.2 2 1.8 3.8 3.8 4.2"></path></svg>
+                    <span id="detail-primary-label">WhatsApp Enquiry</span>
+                  </button>
+                  <div class="detail-secondary-row">
+                    <button class="detail-secondary-btn" type="button" onclick="showPage('contact')">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72l.34 2.73a2 2 0 0 1-.57 1.73l-1.2 1.2a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 1.73-.57l2.73.34A2 2 0 0 1 22 16.92z"></path></svg>
+                      <span id="detail-secondary-label">Call Now</span>
+                    </button>
+                    <div class="detail-note-btn" id="detail-note-label">Bulk Orders<br>Welcome</div>
+                  </div>
+                </div>
+
+                <div class="detail-trust-row" id="detail-trust-row"></div>
               </div>
             </div>
           </div>
@@ -2488,42 +3558,35 @@
       <section class="page" id="page-brands">
         <div class="container page-shell">
           <div class="page-title-block">
-            <h1>Browse by Brand</h1>
-            <p>Parts from leading OEM and aftermarket manufacturers.</p>
+            <h1 id="brands-page-title">Browse by Brand</h1>
+            <p id="brands-page-copy">Parts from leading OEM and aftermarket manufacturers.</p>
           </div>
-          <div class="brands-grid">
-            <div class="brand-card"><div class="logo-round">BSH</div><strong>Bosch</strong><div class="count">840+ Parts</div></div>
-            <div class="brand-card"><div class="logo-round">DNS</div><strong>Denso</strong><div class="count">620+ Parts</div></div>
-            <div class="brand-card"><div class="logo-round">TYT</div><strong>Toyota</strong><div class="count">480+ Parts</div></div>
-            <div class="brand-card"><div class="logo-round">VLO</div><strong>Valeo</strong><div class="count">320+ Parts</div></div>
-            <div class="brand-card"><div class="logo-round">NGK</div><strong>NGK</strong><div class="count">210+ Parts</div></div>
-            <div class="brand-card"><div class="logo-round">KYB</div><strong>KYB</strong><div class="count">290+ Parts</div></div>
-          </div>
+          <div class="brands-grid" id="brands-grid"></div>
         </div>
       </section>
 
       <section class="page" id="page-contact">
         <div class="container page-shell">
           <div class="page-title-block">
-            <h1>Contact SV Enterprises</h1>
-            <p>Reach us for OEM matching, brand availability, pricing, and urgent part enquiries.</p>
+            <h1 id="contact-page-title">Contact SV Enterprises</h1>
+            <p id="contact-page-copy">Reach us for OEM matching, brand availability, pricing, and urgent part enquiries.</p>
           </div>
           <div class="contact-page">
             <div class="biz-card">
-              <h1>SV Enterprises</h1>
-              <span class="brand-sub">Automobile Spare Parts Dealer</span>
+              <h1 id="contact-card-title">SV Enterprises</h1>
+              <span class="brand-sub" id="contact-card-subtitle">Automobile Spare Parts Dealer</span>
               <div class="biz-row"><div class="cat-icon">PH</div><div><small>Phone</small><strong>+91 80 2345 6789</strong></div></div>
               <div class="biz-row"><div class="cat-icon">WA</div><div><small>WhatsApp</small><strong>+91 98765 43210</strong></div></div>
               <div class="biz-row"><div class="cat-icon">EM</div><div><small>Email</small><strong>info@sventerprises.in</strong></div></div>
-              <div class="biz-row"><div class="cat-icon">AD</div><div><small>Address</small><strong>Auto Parts Market, Shivajinagar, Bangalore - 560001</strong></div></div>
+              <div class="biz-row"><div class="cat-icon">AD</div><div><small>Address</small><strong id="contact-address">Auto Parts Market, Shivajinagar, Bangalore - 560001</strong></div></div>
             </div>
             <div class="contact-side">
               <div class="hours-card">
-                <div class="kicker">Hours</div>
-                <h2 class="section-title">Working Hours</h2>
-                <p class="hero-copy">Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                <div class="kicker" id="contact-hours-kicker">Hours</div>
+                <h2 class="section-title" id="contact-hours-title">Working Hours</h2>
+                <p class="hero-copy" id="contact-hours-copy">Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
               </div>
-              <div class="map-card"><div><strong>Auto Parts Market, Bangalore</strong><br><small>Open location in Google Maps</small></div></div>
+              <div class="map-card"><div><strong id="contact-map-title">Auto Parts Market, Bangalore</strong><br><small id="contact-map-copy">Open location in Google Maps</small></div></div>
             </div>
           </div>
         </div>
@@ -2531,62 +3594,30 @@
 
       <section class="page" id="page-search">
         <div class="container page-shell search-page-wrap">
-          <div class="breadcrumb">Home &gt; <span>Search</span></div>
+          <div class="breadcrumb" id="search-breadcrumb">Home &gt; <span>Search</span></div>
           <div class="page-title-block">
-            <h1>Search<br>Parts</h1>
-            <p>OEM number, product code, brand, vehicle model, or category.</p>
+            <h1 id="search-page-title">Search<br>Parts</h1>
+            <p id="search-page-copy">OEM number, product code, brand, vehicle model, or category.</p>
           </div>
           <div class="search-panel">
-            <div class="search-bar" role="search" aria-label="Search spare parts">
+            <div class="search-bar" id="search-bar" role="search" aria-label="Search spare parts">
               <label class="search-input-wrap">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-                <input type="search" placeholder="Search OEM, product code, brand..." />
+                <input id="search-page-input" type="search" placeholder="Search OEM, product code, brand..." />
               </label>
-              <button class="search-submit" type="button">Search</button>
+              <button class="search-submit" id="search-submit-label" type="button">Search</button>
             </div>
             <div class="suggestion-block">
-              <div class="suggestion-label">Popular searches</div>
-              <div class="suggestion-chips">
-                <button class="suggestion-chip" type="button">Brake pads</button>
-                <button class="suggestion-chip" type="button">Oil filter</button>
-                <button class="suggestion-chip" type="button">04465-0K240</button>
-                <button class="suggestion-chip" type="button">Hella lamps</button>
-                <button class="suggestion-chip" type="button">Toyota Hilux</button>
-              </div>
+              <div class="suggestion-label" id="search-suggestion-label">Popular searches</div>
+              <div class="suggestion-chips" id="search-suggestion-chips"></div>
             </div>
           </div>
           <div class="search-results-head">
-            <h2>Suggested parts</h2>
-            <button class="see-all-link" type="button">See all 12 -></button>
+            <h2 id="search-results-title">Suggested parts</h2>
+            <button class="see-all-link" id="search-see-all" type="button">See all 12 -></button>
           </div>
-          <div class="search-filter-row">
-            <button class="search-filter-chip active" type="button">All</button>
-            <button class="search-filter-chip" type="button">Brakes</button>
-            <button class="search-filter-chip" type="button">Lighting</button>
-            <button class="search-filter-chip" type="button">Filters</button>
-          </div>
-          <div class="demo-product-grid">
-            <button class="demo-product-card" type="button" onclick="showPage('product')">
-              <div class="demo-product-visual">BP</div>
-              <div class="demo-product-body"><h3>Bosch Brake Pad Set</h3><p>04465-0K240<br>Bosch - Brakes</p></div>
-              <div class="demo-product-price">₹2,400<span>In stock</span></div>
-            </button>
-            <button class="demo-product-card" type="button" onclick="showPage('product')">
-              <div class="demo-product-visual">HL</div>
-              <div class="demo-product-body"><h3>Hella H7 Lamp Pair</h3><p>HL-H7-55W<br>Hella - Lighting</p></div>
-              <div class="demo-product-price">₹1,850<span>In stock</span></div>
-            </button>
-            <button class="demo-product-card" type="button" onclick="showPage('product')">
-              <div class="demo-product-visual">OF</div>
-              <div class="demo-product-body"><h3>Elofic Oil Filter</h3><p>EOF-1180<br>Elofic - Filters</p></div>
-              <div class="demo-product-price">₹420<span>In stock</span></div>
-            </button>
-            <button class="demo-product-card" type="button" onclick="showPage('product')">
-              <div class="demo-product-visual">DB</div>
-              <div class="demo-product-body"><h3>Gates Drive Belt</h3><p>6PK-1125<br>Gates - Service</p></div>
-              <div class="demo-product-price">₹980<span>In stock</span></div>
-            </button>
-          </div>
+          <div class="search-filter-row" id="search-filter-row"></div>
+          <div class="demo-product-grid" id="search-results-grid"></div>
         </div>
       </section>
     </main>
@@ -2597,10 +3628,10 @@
           <span class="brand-mark">SV</span>
           <span>
             <span class="brand-name">SV Enterprises</span>
-            <span class="brand-sub">Auto Parts Bangalore</span>
+            <span class="brand-sub" id="footer-brand-sub">Auto Parts Bangalore</span>
           </span>
         </div>
-        <p>Bangalore's trusted automobile spare parts dealer for cars, commercial vehicles, tractors, construction equipment, forklifts, and two-wheelers.</p>
+        <p id="footer-copy">Bangalore's trusted automobile spare parts dealer for cars, commercial vehicles, tractors, construction equipment, forklifts, and two-wheelers.</p>
       </div>
     </footer>
 
@@ -2610,19 +3641,12 @@
     <aside class="filter-sheet" aria-label="Filter parts panel">
       <div class="filter-head">
         <div>
-          <h2 class="filter-title">Filter <span>Parts</span></h2>
-          <p class="filter-copy">Narrow results by category, brand, vehicle, and tool type.</p>
+          <h2 class="filter-title" id="filter-title">Filter <span>Parts</span></h2>
+          <p class="filter-copy" id="filter-copy">Narrow results by category, brand, vehicle, and tool type.</p>
         </div>
         <button class="close-btn" type="button" onclick="closeFilterSheet()" aria-label="Close filters">&times;</button>
       </div>
-      <div class="filter-form">
-        <label class="filter-field"><span>Category</span><select><option>Select Category</option><option>Engine Parts</option><option>Brake Parts</option><option>Suspension</option><option>Electrical</option><option>Filters</option><option>Transmission</option></select></label>
-        <label class="filter-field"><span>Brand</span><select><option>Select Brand</option><option>Bosch</option><option>Denso</option><option>Brembo</option><option>KYB</option><option>Valeo</option><option>Toyota</option></select></label>
-        <label class="filter-field"><span>Vehicle Type</span><select><option>Select Vehicle Type</option><option>Car</option><option>SUV</option><option>Commercial Vehicle</option><option>Construction Vehicle</option><option>Two Wheeler</option></select></label>
-        <label class="filter-field"><span>Vehicle Manufacturer</span><select><option>Select Vehicle Manufacturer</option><option>Toyota</option><option>Mahindra</option><option>Tata</option><option>Maruti Suzuki</option><option>Hyundai</option><option>Ashok Leyland</option></select></label>
-        <label class="filter-field"><span>Vehicle Model</span><select><option>Select Vehicle Model</option><option>Fortuner</option><option>Innova</option><option>Hi-Lux</option><option>Bolero</option><option>Nexon</option><option>Swift</option></select></label>
-        <label class="filter-field"><span>Tool Type</span><select><option>Select Tool Type</option><option>Diagnostic Tool</option><option>Hand Tool</option><option>Service Tool</option><option>Workshop Equipment</option><option>Measuring Tool</option></select></label>
-      </div>
+      <div class="filter-form" id="filter-form"></div>
       <div class="filter-actions">
         <button class="btn btn-secondary" type="button" onclick="resetFilterSelections()">Reset</button>
         <button class="btn btn-primary" type="button" onclick="applyFilterSelections()">Apply Filters</button>
@@ -2631,7 +3655,140 @@
   </div>
 
   <script>
-    const pageIds = ["home", "category", "vehicle", "vehicle-detail", "product", "brands", "contact", "search"];
+    const pageIds = ["home", "categories", "category", "vehicle", "vehicle-detail", "product", "brands", "contact", "search"];
+    const SITE_URL = "https://new-sv-auto-test.web.app";
+    const categoryCatalog = {
+      "Brake Parts": {
+        copy: "High quality brake components for cars, SUVs, MUVs and commercial vehicles.",
+        products: [
+          { name: "Brake Disc Rotor", oem: "51712M68K00", desc: "Premium quality ventilated brake disc for front axle.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "BD", popularity: 1 },
+          { name: "Brake Pad Set", oem: "58101B0A20", desc: "Ceramic brake pad set with low dust and noise.", brand: "MOBIS", image: "assets/brake-disc-card.svg", fallback: "BP", popularity: 2 },
+          { name: "Brake Caliper Assy", oem: "58180M68K00", desc: "Complete front brake caliper assembly for workshop fitment.", brand: "MANDO", image: "assets/brake-disc-card.svg", fallback: "BC", popularity: 3 },
+          { name: "Brake Drum", oem: "43512M68K00", desc: "High durability brake drum for rear axle applications.", brand: "TVS", image: "assets/brake-disc-card.svg", fallback: "BD", popularity: 4 },
+          { name: "ABS Wheel Sensor", oem: "95670M68K00", desc: "ABS sensor for reliable braking performance and safety.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "AS", popularity: 5 },
+          { name: "Brake Shoe Set", oem: "58305M68K00", desc: "Rear brake shoe set for drum brake service replacement.", brand: "HITACHI", image: "assets/brake-disc-card.svg", fallback: "BS", popularity: 6 }
+        ]
+      },
+      "Engine Parts": {
+        copy: "Workshop-ready engine service parts for daily running cars, utility vehicles and fleet maintenance.",
+        products: [
+          { name: "Oil Filter Cartridge", oem: "90915YZZD2", desc: "High efficiency oil filter for scheduled engine service.", brand: "ELOFIC", image: "assets/brake-disc-card.svg", fallback: "OF", popularity: 1 },
+          { name: "Air Filter Element", oem: "17801YZZA1", desc: "Clean airflow filter for better combustion and mileage.", brand: "TOYOTA", image: "assets/brake-disc-card.svg", fallback: "AF", popularity: 2 },
+          { name: "Timing Belt Kit", oem: "13568-09041", desc: "Reliable timing kit for smooth engine synchronization.", brand: "GATES", image: "assets/brake-disc-card.svg", fallback: "TB", popularity: 3 },
+          { name: "Cylinder Head Gasket", oem: "11115-0L010", desc: "OE-grade gasket sealing kit for engine overhaul jobs.", brand: "NPR", image: "assets/brake-disc-card.svg", fallback: "HG", popularity: 4 }
+        ]
+      },
+      "Suspension": {
+        copy: "Ride control and suspension components for stable handling, heavy usage and fleet upkeep.",
+        products: [
+          { name: "Shock Absorber", oem: "48510-09N20", desc: "Gas charged front shock absorber for stable ride quality.", brand: "KYB", image: "assets/brake-disc-card.svg", fallback: "SA", popularity: 1 },
+          { name: "Lower Arm Bush", oem: "48654-0K020", desc: "Durable suspension bush for reduced vibration and noise.", brand: "555", image: "assets/brake-disc-card.svg", fallback: "LB", popularity: 2 },
+          { name: "Stabilizer Link", oem: "48820-0K010", desc: "Strong link rod for balanced cornering and body control.", brand: "CTR", image: "assets/brake-disc-card.svg", fallback: "SL", popularity: 3 },
+          { name: "Coil Spring", oem: "48131-0K340", desc: "Heavy-duty spring for restored ride height and support.", brand: "LESJOFORS", image: "assets/brake-disc-card.svg", fallback: "CS", popularity: 4 }
+        ]
+      },
+      "Electrical": {
+        copy: "Fast moving electrical parts for diagnostics, charging systems, sensors and lighting support.",
+        products: [
+          { name: "O2 Sensor", oem: "89467-30030", desc: "OE-spec oxygen sensor for emission control and mileage.", brand: "DENSO", image: "assets/brake-disc-card.svg", fallback: "O2", popularity: 1 },
+          { name: "Alternator Assy", oem: "27060-0L170", desc: "Charging unit for consistent battery and electrical load.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "AL", popularity: 2 },
+          { name: "Head Lamp Relay", oem: "90987-02028", desc: "Reliable relay for lighting circuit protection and control.", brand: "HELLA", image: "assets/brake-disc-card.svg", fallback: "RL", popularity: 3 },
+          { name: "Battery Terminal Set", oem: "BT-2210", desc: "Heavy gauge terminal set for workshop battery replacements.", brand: "LUCAS", image: "assets/brake-disc-card.svg", fallback: "BT", popularity: 4 }
+        ]
+      },
+      "Filters": {
+        copy: "Routine service filters for cleaner airflow, better engine protection and dependable maintenance cycles.",
+        products: [
+          { name: "Fuel Filter Assembly", oem: "23390-0L041", desc: "Fuel filtration unit for clean injection performance.", brand: "DELPHI", image: "assets/brake-disc-card.svg", fallback: "FF", popularity: 1 },
+          { name: "Cabin Filter", oem: "87139-0D070", desc: "Dust and pollen cabin filter for passenger comfort.", brand: "MAHLE", image: "assets/brake-disc-card.svg", fallback: "CF", popularity: 2 },
+          { name: "Hydraulic Filter", oem: "HF-5402", desc: "Hydraulic system filter for workshop and equipment service.", brand: "DONALDSON", image: "assets/brake-disc-card.svg", fallback: "HF", popularity: 3 },
+          { name: "Air Cleaner Set", oem: "17801-30040", desc: "Service replacement air cleaner for diesel utility vehicles.", brand: "MANN", image: "assets/brake-disc-card.svg", fallback: "AC", popularity: 4 }
+        ]
+      },
+      "Transmission": {
+        copy: "Fast moving clutch and drivetrain components for utility vehicles, pickups and commercial use.",
+        products: [
+          { name: "Clutch Cover", oem: "31210-0K281", desc: "Heavy-duty clutch cover for reliable torque transfer.", brand: "AISIN", image: "assets/brake-disc-card.svg", fallback: "CC", popularity: 1 },
+          { name: "Clutch Plate", oem: "31250-0K280", desc: "Friction disc engineered for smoother gear shifts.", brand: "EXEDY", image: "assets/brake-disc-card.svg", fallback: "CP", popularity: 2 },
+          { name: "Release Bearing", oem: "31230-71010", desc: "Low-noise bearing for dependable clutch release action.", brand: "NSK", image: "assets/brake-disc-card.svg", fallback: "RB", popularity: 3 },
+          { name: "CV Joint Kit", oem: "43420-0K020", desc: "Drive shaft CV kit for long service life and fitment ease.", brand: "GSP", image: "assets/brake-disc-card.svg", fallback: "CV", popularity: 4 }
+        ]
+      },
+      "Cooling": {
+        copy: "Radiator and cooling line parts for heavy running vehicles, workshop repairs and seasonal maintenance.",
+        products: [
+          { name: "Radiator Assembly", oem: "16400-0L240", desc: "Complete radiator unit for dependable engine cooling.", brand: "DENSO", image: "assets/brake-disc-card.svg", fallback: "RA", popularity: 1 },
+          { name: "Coolant Hose Set", oem: "16571-0L070", desc: "Moulded hose kit for leak-free coolant circulation.", brand: "GATES", image: "assets/brake-disc-card.svg", fallback: "CH", popularity: 2 },
+          { name: "Thermostat Valve", oem: "90916-03100", desc: "Accurate temperature regulation for engine protection.", brand: "TOYOTA", image: "assets/brake-disc-card.svg", fallback: "TV", popularity: 3 },
+          { name: "Cooling Fan Motor", oem: "16363-0L050", desc: "Fan motor assembly for stable airflow and heat control.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "FM", popularity: 4 }
+        ]
+      },
+      "Body Parts": {
+        copy: "Exterior trims, lamps and replacement body hardware for repair, accident work and fleet upkeep.",
+        products: [
+          { name: "Head Lamp Assembly", oem: "81150-0K340", desc: "Clear lens head lamp assembly for right side fitment.", brand: "HELLA", image: "assets/brake-disc-card.svg", fallback: "HL", popularity: 1 },
+          { name: "Door Mirror", oem: "87910-0K241", desc: "Replacement side mirror for daily use utility vehicles.", brand: "TYC", image: "assets/brake-disc-card.svg", fallback: "DM", popularity: 2 },
+          { name: "Tail Lamp Unit", oem: "81550-0K120", desc: "Rear tail lamp with OE-style fit and light output.", brand: "DEPO", image: "assets/brake-disc-card.svg", fallback: "TL", popularity: 3 },
+          { name: "Outer Door Handle", oem: "69210-0K010", desc: "Durable exterior door handle for service replacement.", brand: "TOYOTA", image: "assets/brake-disc-card.svg", fallback: "DH", popularity: 4 }
+        ]
+      }
+    };
+    const categoryOverviewItems = [
+      { title: "Engine Parts", desc: "Pistons, gaskets, valves, belts, filters and service kits.", count: "420+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Brake Parts", desc: "Pads, discs, drums, shoes, boosters and calipers.", count: "280+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Suspension", desc: "Shocks, springs, bushings, link rods and control arms.", count: "310+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Electrical", desc: "Sensors, relays, switches, alternators and wiring parts.", count: "560+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Filters", desc: "Air, oil, fuel, cabin and hydraulic filters.", count: "190+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Transmission", desc: "Clutch, gearbox, axle, CV joints and mounts.", count: "240+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Cooling", desc: "Radiators, fans, hoses, tanks and thermostats.", count: "175+ Parts", image: "assets/brake-disc-card.svg" },
+      { title: "Body Parts", desc: "Mirrors, lamps, panels, handles and exterior trims.", count: "360+ Parts", image: "assets/brake-disc-card.svg" }
+    ];
+    const homeModes = {
+      automobile: {
+        title: 'Automobile spare parts, <span>ready to source.</span>',
+        copy: "Trusted Bangalore supplier for car, commercial, tractor, construction, forklift, and two-wheeler parts. Search by OEM number, product code, vehicle, category, or brand.",
+        points: ["5000+ Parts In Stock", "Same Day Dispatch", "GST Invoice Available"],
+        categoryTitle: 'Search by <span>Category</span>',
+        featuredTitle: "Featured Parts",
+        brands: ["Annabond", "Ceekay", "Delphi", "Elofic", "Gabriel", "Gates", "Hella", "Hi-Q+", "NGK", "OSRAM", "Varroc", "Wurth"],
+        categories: [
+          { title: "Engine Parts", desc: "Pistons, gaskets, valves, belts, filters and service kits.", count: "420+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Brake Parts", desc: "Pads, discs, drums, shoes, boosters and calipers.", count: "280+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Suspension", desc: "Shocks, springs, bushings, link rods and control arms.", count: "310+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Electrical", desc: "Sensors, relays, switches, alternators and wiring parts.", count: "560+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Filters", desc: "Air, oil, fuel, cabin and hydraulic filters.", count: "190+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Transmission", desc: "Clutch, gearbox, axle, CV joints and mounts.", count: "240+ Parts", image: "assets/brake-disc-card.svg" }
+        ],
+        featured: [
+          { code: "BRK", name: "Front Brake Disc", meta: "OEM: 43512-0K080", brand: "Bosch" },
+          { code: "O2", name: "O2 Sensor", meta: "OEM: 89467-30030", brand: "Denso" },
+          { code: "SHK", name: "Shock Absorber", meta: "OEM: 48510-09N20", brand: "KYB" }
+        ]
+      },
+      industrial: {
+        title: 'Wholesale spare parts & <span>industrial products.</span>',
+        copy: "Trusted dealer for industrial motors, bearings, seals, hydraulic products, couplings, and workshop consumables at wholesale prices in Bangalore.",
+        points: ["Bulk Orders Welcome", "Fast Dealer Support", "Bangalore Wholesale Supply"],
+        categoryTitle: 'Industrial <span>Categories</span>',
+        featuredTitle: "Top Industrial Products",
+        brands: ["SKF", "NSK", "FAG", "Fenner", "Bonfiglioli", "Hindustan", "Bosch Rexroth", "Janatics", "Parker", "ABB", "Siemens", "Wurth"],
+        categories: [
+          { title: "Bearings", desc: "Ball bearings, roller bearings, pedestal units and bearing kits.", count: "260+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Hydraulic Parts", desc: "Hoses, fittings, seals, pumps and hydraulic service parts.", count: "190+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Motors", desc: "AC motors, brake motors, geared motors and electrical drives.", count: "140+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Gearboxes", desc: "Helical, worm, bevel and reduction gearbox assemblies.", count: "110+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Pneumatic Parts", desc: "FRL units, cylinders, valves, hoses and air line accessories.", count: "175+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Seals and Couplings", desc: "Oil seals, mechanical seals, jaw couplings and chain couplings.", count: "220+ Products", image: "assets/brake-disc-card.svg" }
+        ],
+        featured: [
+          { code: "MTR", name: "3 Phase Electric Motor", meta: "2 HP | Foot Mount", brand: "ABB" },
+          { code: "BRG", name: "Deep Groove Bearing", meta: "6205 ZZ", brand: "SKF" },
+          { code: "HYD", name: "Hydraulic Hose Assembly", meta: "High Pressure", brand: "Parker" }
+        ]
+      }
+    };
+    let currentCategory = "Brake Parts";
+    let currentHomeMode = "automobile";
     const vehicleRanges = {
       tractors: {
         title: "Tractors",
@@ -2670,6 +3827,445 @@
         parts: ["Forklift Fork Pin", "Mast Roller Bearing", "Hydraulic Hose", "Control Valve", "Solid Tyre", "Brake Master Cylinder", "Reverse Alarm", "Load Wheel Bearing"]
       }
     };
+    const siteModes = {
+      automobile: {
+        brandSub: "Auto Parts Bangalore",
+        nav: {
+          explore: "Search by Vehicle",
+          search: "Search Parts",
+          quote: "Get Quote",
+          mobileSearch: "Search"
+        },
+        home: {
+          title: 'Automobile spare parts, <span>ready to source.</span>',
+          copy: "Trusted Bangalore supplier for car, commercial, tractor, construction, forklift, and two-wheeler parts. Search by OEM number, product code, vehicle, category, or brand.",
+          points: ["5000+ Parts In Stock", "Same Day Dispatch", "GST Invoice Available"],
+          categoryTitle: 'Search by <span>Category</span>',
+          featuredTitle: "Featured Parts",
+          brandsKicker: "Manufacturers",
+          brandsTitle: "Top Brands",
+          advantageKicker: "Why Us",
+          advantageTitle: "Our Advantage",
+          contactTitle: "Need a part?",
+          contactCopy: "Send your enquiry by WhatsApp, call, or email. We will help identify the right spare and respond fast.",
+          advantages: [
+            { title: "OEM Matching", copy: "Share the part number or old sample and we will match the right replacement." },
+            { title: "Wholesale Supply", copy: "Support for workshops, retailers, fleets, and repeat B2B buyers." },
+            { title: "Same Day Response", copy: "Quick quote support on moving parts and urgent availability checks." },
+            { title: "Bangalore Pickup", copy: "Ready support for local dispatch, counter pickup, and courier coordination." }
+          ],
+          contactList: [
+            { label: "WhatsApp", value: "+91 98765 43210" },
+            { label: "Call", value: "+91 80 2345 6789" },
+            { label: "Email", value: "info@sventerprises.in" }
+          ],
+          featured: [
+            { category: "Brake Parts", product: "Brake Disc Rotor", code: "BRK" },
+            { category: "Electrical", product: "O2 Sensor", code: "O2" },
+            { category: "Suspension", product: "Shock Absorber", code: "SHK" }
+          ]
+        },
+        categoriesOverview: {
+          title: "Browse All Categories",
+          copy: "Explore the main automobile spare parts categories we supply in Bangalore for workshops, retailers, fleet operators and wholesale buyers."
+        },
+        categories: [
+          { title: "Brake Parts", desc: "Pads, discs, drums, calipers, boosters and brake hardware.", count: "280+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Engine Parts", desc: "Filters, belts, gaskets, service parts and overhaul components.", count: "420+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Suspension", desc: "Shocks, springs, bushes, links and steering support items.", count: "310+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Electrical", desc: "Sensors, relays, alternators, switches and lamps.", count: "560+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Filters", desc: "Air, oil, cabin, fuel and hydraulic service filters.", count: "190+ Parts", image: "assets/brake-disc-card.svg" },
+          { title: "Transmission", desc: "Clutch, CV joints, release bearings and drivetrain items.", count: "240+ Parts", image: "assets/brake-disc-card.svg" }
+        ],
+        brands: ["Annabond", "Ceekay", "Delphi", "Elofic", "Gabriel", "Gates", "Hella", "Hi-Q+", "NGK", "OSRAM", "Varroc", "Wurth"],
+        brandsPage: {
+          title: "Browse by Brand",
+          copy: "Parts from leading OEM and aftermarket manufacturers for passenger, utility, and commercial vehicles."
+        },
+        contactPage: {
+          title: "Contact SV Enterprises",
+          copy: "Reach us for OEM matching, brand availability, pricing, and urgent automobile spare part enquiries.",
+          subtitle: "Automobile Spare Parts Dealer",
+          address: "Auto Parts Market, Shivajinagar, Bangalore - 560001",
+          hoursKicker: "Hours",
+          hoursTitle: "Working Hours",
+          hoursCopy: "Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed",
+          mapTitle: "Auto Parts Market, Bangalore",
+          mapCopy: "Open location in Google Maps"
+        },
+        searchPage: {
+          breadcrumb: "Home > Search",
+          title: "Search<br>Parts",
+          copy: "OEM number, product code, brand, vehicle model, or category.",
+          placeholder: "Search OEM, product code, brand...",
+          suggestionLabel: "Popular searches",
+          resultsTitle: "Suggested parts",
+          seeAll: "See all 12 ->",
+          filters: ["All", "Brakes", "Lighting", "Filters"],
+          suggestions: ["Brake pads", "Oil filter", "04465-0K240", "Hella lamps", "Toyota Hilux"],
+          results: [
+            { category: "Brake Parts", product: "Brake Pad Set", code: "BP", meta: "04465-0K240", price: "₹2,400", status: "In stock" },
+            { category: "Electrical", product: "Head Lamp Relay", code: "HL", meta: "HL-H7-55W", price: "₹1,850", status: "In stock" },
+            { category: "Filters", product: "Oil Filter Cartridge", code: "OF", meta: "EOF-1180", price: "₹420", status: "In stock" },
+            { category: "Transmission", product: "Clutch Plate", code: "DB", meta: "6PK-1125", price: "₹980", status: "In stock" }
+          ]
+        },
+        filterPanel: {
+          title: 'Filter <span>Parts</span>',
+          copy: "Narrow results by category, brand, vehicle, and tool type.",
+          fields: [
+            { label: "Category", placeholder: "Select Category", options: ["Brake Parts", "Engine Parts", "Suspension", "Electrical", "Filters", "Transmission"] },
+            { label: "Brand", placeholder: "Select Brand", options: ["Bosch", "Denso", "Brembo", "KYB", "Valeo", "Toyota"] },
+            { label: "Vehicle Type", placeholder: "Select Vehicle Type", options: ["Car", "SUV", "Commercial Vehicle", "Construction Vehicle", "Two Wheeler"] },
+            { label: "Vehicle Manufacturer", placeholder: "Select Vehicle Manufacturer", options: ["Toyota", "Mahindra", "Tata", "Maruti Suzuki", "Hyundai", "Ashok Leyland"] },
+            { label: "Vehicle Model", placeholder: "Select Vehicle Model", options: ["Fortuner", "Innova", "Hi-Lux", "Bolero", "Nexon", "Swift"] },
+            { label: "Tool Type", placeholder: "Select Tool Type", options: ["Diagnostic Tool", "Hand Tool", "Service Tool", "Workshop Equipment", "Measuring Tool"] }
+          ]
+        },
+        explore: {
+          title: "Search by Vehicle",
+          copy: "Select a vehicle segment to find compatible spare parts faster.",
+          ranges: {
+            tractors: { title: "Tractors", copy: "Agriculture tractor parts for field duty, hydraulics, clutch, lighting, and routine service.", image: "assets/tractor-hero-provided.png", parts: ["Clutch Plate and Pressure Plate", "Hydraulic Pump", "Fuel Filter Assembly", "Work Lamp LED", "Radiator Hose", "Brake Shoe Set", "Steering Ball Joint", "Engine Mount"] },
+            "bus-trailers": { title: "Bus and Trailers", copy: "Heavy-duty fleet parts for brake, suspension, body electrical, lamps, and trailer hardware.", image: "assets/car-suv-cutout.png", parts: ["Air Brake Valve", "Brake Lining Kit", "Tail Lamp Assembly", "Leaf Spring Bush", "Wheel Bearing Kit", "Trailer Coupling", "Side Marker Lamp", "Shock Absorber"] },
+            construction: { title: "Construction Vehicles", copy: "High-demand parts for loaders, backhoes, excavators, site vehicles, and construction equipment.", image: "assets/hero-machine-parts-cutout.png", parts: ["Work Lamp H3", "Work Lamp LED", "Head Lamps", "Tail Lamps", "Hydraulic Filter", "Bucket Tooth", "Starter Motor", "Radiator Assembly"] },
+            "three-wheeler": { title: "Three Wheeler", copy: "Auto rickshaw spares for engine, body, cables, lighting, brake, and service requirements.", image: "assets/car-sedan-cutout.png", parts: ["Clutch Cable", "Brake Drum", "Head Lamp Unit", "Accelerator Cable", "Air Filter", "Spark Plug", "Silencer Assembly", "Wheel Bearing"] },
+            "two-wheeler": { title: "Two Wheeler", copy: "Bike and scooter parts for daily service, braking, lighting, cables, filters, and electricals.", image: "assets/car-sedan-cutout.png", parts: ["Disc Pad Set", "Drive Belt", "Brake Cable", "Indicator Lamp", "Oil Filter", "Chain Sprocket Kit", "Battery Relay", "Mirror Set"] },
+            forklift: { title: "Forklift", copy: "Industrial forklift parts for mast, hydraulic, drivetrain, brake, electrical, and service systems.", image: "assets/hero-machine-parts-cutout.png", parts: ["Forklift Fork Pin", "Mast Roller Bearing", "Hydraulic Hose", "Control Valve", "Solid Tyre", "Brake Master Cylinder", "Reverse Alarm", "Load Wheel Bearing"] }
+          },
+          items: [
+            { key: "tractors", title: "Tractors", desc: "Clutch, filters, hydraulics, lights, and service parts.", badge: "TR" },
+            { key: "bus-trailers", title: "Bus and Trailers", desc: "Brake, suspension, lamps, body, and heavy-duty spares.", badge: "BT" },
+            { key: "construction", title: "Construction", desc: "Excavator, loader, backhoe and site equipment spares.", badge: "CN" },
+            { key: "three-wheeler", title: "Three Wheeler", desc: "Auto rickshaw engine, body, cable and service parts.", badge: "3W" },
+            { key: "two-wheeler", title: "Two Wheeler", desc: "Bike and scooter filters, cables, brakes, and electricals.", badge: "2W" },
+            { key: "forklift", title: "Forklift", desc: "Industrial lifting, mast, hydraulic and service parts.", badge: "FL" }
+          ]
+        },
+        detail: {
+          compatTitle: "Compatible With",
+          specTitle: "Technical Specs",
+          descriptionTitle: "Product Description",
+          primaryLabel: "WhatsApp Enquiry",
+          secondaryLabel: "Call Now",
+          noteLabel: "Bulk Orders<br>Welcome",
+          metaPoints: ["Wholesale Prices", "Fast Enquiry", "Bangalore Dealer"],
+          trust: [
+            { title: "5000+ Parts", subtitle: "In Stock", icon: "shield" },
+            { title: "Same Day Dispatch", subtitle: "Bangalore", icon: "truck" },
+            { title: "GST Invoice", subtitle: "Available", icon: "doc" }
+          ]
+        },
+        footer: {
+          copy: "Bangalore's trusted automobile spare parts dealer for cars, commercial vehicles, tractors, construction equipment, forklifts, and two-wheelers."
+        },
+        catalog: {
+          "Brake Parts": {
+            copy: "High quality brake components for cars, SUVs, MUVs and commercial vehicles.",
+            products: [
+              { name: "Brake Disc Rotor", oem: "51712M68K00", desc: "Premium quality ventilated brake disc for front axle.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "BD", popularity: 1, compatibility: ["Maruti Suzuki Swift (2011-17)", "Maruti Suzuki Dzire (2011-17)", "Maruti Suzuki Ertiga (2012-18)", "Maruti Suzuki WagonR (2010-19)"], specs: ["Type: Ventilated Disc", "Diameter: 275 mm", "Bolt Hole: 4", "Position: Front Axle", "Thickness: 24 mm", "Material: Cast Iron"], description: "High performance ventilated brake disc rotor for front axle. Precision machined for smooth braking, reduced heat build-up and longer life. Manufactured to OEM standards for perfect fit and safety." },
+              { name: "Brake Pad Set", oem: "58101B0A20", desc: "Ceramic brake pad set with low dust and noise.", brand: "MOBIS", image: "assets/brake-disc-card.svg", fallback: "BP", popularity: 2 },
+              { name: "Brake Caliper Assy", oem: "58180M68K00", desc: "Complete front brake caliper assembly for workshop fitment.", brand: "MANDO", image: "assets/brake-disc-card.svg", fallback: "BC", popularity: 3 },
+              { name: "Brake Drum", oem: "43512M68K00", desc: "High durability brake drum for rear axle applications.", brand: "TVS", image: "assets/brake-disc-card.svg", fallback: "BD", popularity: 4 }
+            ]
+          },
+          "Engine Parts": { copy: "Workshop-ready engine service parts for daily running cars, utility vehicles and fleet maintenance.", products: [{ name: "Oil Filter Cartridge", oem: "90915YZZD2", desc: "High efficiency oil filter for scheduled engine service.", brand: "ELOFIC", image: "assets/brake-disc-card.svg", fallback: "OF", popularity: 1 }, { name: "Air Filter Element", oem: "17801YZZA1", desc: "Clean airflow filter for better combustion and mileage.", brand: "TOYOTA", image: "assets/brake-disc-card.svg", fallback: "AF", popularity: 2 }, { name: "Timing Belt Kit", oem: "13568-09041", desc: "Reliable timing kit for smooth engine synchronization.", brand: "GATES", image: "assets/brake-disc-card.svg", fallback: "TB", popularity: 3 }, { name: "Cylinder Head Gasket", oem: "11115-0L010", desc: "OE-grade gasket sealing kit for engine overhaul jobs.", brand: "NPR", image: "assets/brake-disc-card.svg", fallback: "HG", popularity: 4 }] },
+          "Suspension": { copy: "Ride control and suspension components for stable handling, heavy usage and fleet upkeep.", products: [{ name: "Shock Absorber", oem: "48510-09N20", desc: "Gas charged front shock absorber for stable ride quality.", brand: "KYB", image: "assets/brake-disc-card.svg", fallback: "SA", popularity: 1 }, { name: "Lower Arm Bush", oem: "48654-0K020", desc: "Durable suspension bush for reduced vibration and noise.", brand: "555", image: "assets/brake-disc-card.svg", fallback: "LB", popularity: 2 }, { name: "Stabilizer Link", oem: "48820-0K010", desc: "Strong link rod for balanced cornering and body control.", brand: "CTR", image: "assets/brake-disc-card.svg", fallback: "SL", popularity: 3 }, { name: "Coil Spring", oem: "48131-0K340", desc: "Heavy-duty spring for restored ride height and support.", brand: "LESJOFORS", image: "assets/brake-disc-card.svg", fallback: "CS", popularity: 4 }] },
+          "Electrical": { copy: "Fast moving electrical parts for diagnostics, charging systems, sensors and lighting support.", products: [{ name: "O2 Sensor", oem: "89467-30030", desc: "OE-spec oxygen sensor for emission control and mileage.", brand: "DENSO", image: "assets/brake-disc-card.svg", fallback: "O2", popularity: 1 }, { name: "Alternator Assy", oem: "27060-0L170", desc: "Charging unit for consistent battery and electrical load.", brand: "BOSCH", image: "assets/brake-disc-card.svg", fallback: "AL", popularity: 2 }, { name: "Head Lamp Relay", oem: "90987-02028", desc: "Reliable relay for lighting circuit protection and control.", brand: "HELLA", image: "assets/brake-disc-card.svg", fallback: "RL", popularity: 3 }, { name: "Battery Terminal Set", oem: "BT-2210", desc: "Heavy gauge terminal set for workshop battery replacements.", brand: "LUCAS", image: "assets/brake-disc-card.svg", fallback: "BT", popularity: 4 }] },
+          "Filters": { copy: "Routine service filters for cleaner airflow, better engine protection and dependable maintenance cycles.", products: [{ name: "Fuel Filter Assembly", oem: "23390-0L041", desc: "Fuel filtration unit for clean injection performance.", brand: "DELPHI", image: "assets/brake-disc-card.svg", fallback: "FF", popularity: 1 }, { name: "Cabin Filter", oem: "87139-0D070", desc: "Dust and pollen cabin filter for passenger comfort.", brand: "MAHLE", image: "assets/brake-disc-card.svg", fallback: "CF", popularity: 2 }, { name: "Hydraulic Filter", oem: "HF-5402", desc: "Hydraulic system filter for workshop and equipment service.", brand: "DONALDSON", image: "assets/brake-disc-card.svg", fallback: "HF", popularity: 3 }, { name: "Air Cleaner Set", oem: "17801-30040", desc: "Service replacement air cleaner for diesel utility vehicles.", brand: "MANN", image: "assets/brake-disc-card.svg", fallback: "AC", popularity: 4 }] },
+          "Transmission": { copy: "Fast moving clutch and drivetrain components for utility vehicles, pickups and commercial use.", products: [{ name: "Clutch Cover", oem: "31210-0K281", desc: "Heavy-duty clutch cover for reliable torque transfer.", brand: "AISIN", image: "assets/brake-disc-card.svg", fallback: "CC", popularity: 1 }, { name: "Clutch Plate", oem: "31250-0K280", desc: "Friction disc engineered for smoother gear shifts.", brand: "EXEDY", image: "assets/brake-disc-card.svg", fallback: "CP", popularity: 2 }, { name: "Release Bearing", oem: "31230-71010", desc: "Low-noise bearing for dependable clutch release action.", brand: "NSK", image: "assets/brake-disc-card.svg", fallback: "RB", popularity: 3 }, { name: "CV Joint Kit", oem: "43420-0K020", desc: "Drive shaft CV kit for long service life and fitment ease.", brand: "GSP", image: "assets/brake-disc-card.svg", fallback: "CV", popularity: 4 }] }
+        }
+      },
+      industrial: {
+        brandSub: "Industrial Products Bangalore",
+        nav: {
+          explore: "Search by Application",
+          search: "Search Products",
+          quote: "Get Pricing",
+          mobileSearch: "Search"
+        },
+        home: {
+          title: 'Wholesale industrial products, <span>ready for supply.</span>',
+          copy: "Trusted Bangalore dealer for motors, bearings, hydraulics, pneumatics, sealing products, gearboxes and workshop consumables for factories, maintenance teams, and OEM buyers.",
+          points: ["Bulk Orders Welcome", "Factory Supply Support", "Bangalore Wholesale Dispatch"],
+          categoryTitle: 'Industrial <span>Categories</span>',
+          featuredTitle: "Top Industrial Products",
+          brandsKicker: "Industrial Brands",
+          brandsTitle: "Preferred Makes",
+          advantageKicker: "Why Buyers Choose Us",
+          advantageTitle: "Industrial Supply Support",
+          contactTitle: "Need an industrial item?",
+          contactCopy: "Share the application, specification, or old sample. We will help with brand options, compatibility, and quick wholesale pricing.",
+          advantages: [
+            { title: "Application Support", copy: "Selection help for bearing sizes, motor ratings, seal dimensions, and hose assemblies." },
+            { title: "Bulk and Repeat Supply", copy: "Support for factories, maintenance contracts, machine builders, and distributors." },
+            { title: "Specification Matching", copy: "We work from part numbers, dimensions, drawings, and sample references." },
+            { title: "Ready Dispatch Options", copy: "Fast movement on standard industrial consumables and maintenance items." }
+          ],
+          contactList: [
+            { label: "WhatsApp", value: "+91 98765 43210" },
+            { label: "Call", value: "+91 80 2345 6789" },
+            { label: "Email", value: "industrial@sventerprises.in" }
+          ],
+          featured: [
+            { category: "Bearings", product: "Deep Groove Bearing", code: "BRG" },
+            { category: "Motors", product: "3 Phase Electric Motor", code: "MTR" },
+            { category: "Hydraulic Parts", product: "Hydraulic Hose Assembly", code: "HYD" }
+          ]
+        },
+        categoriesOverview: {
+          title: "Browse Industrial Categories",
+          copy: "Explore industrial products for factories, workshops, machine maintenance, utilities, and OEM supply in Bangalore."
+        },
+        categories: [
+          { title: "Bearings", desc: "Deep groove, taper, roller, pedestal and bearing kits.", count: "260+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Hydraulic Parts", desc: "Hoses, fittings, pumps, seals and hydraulic service items.", count: "190+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Motors", desc: "AC motors, brake motors, geared motors and control drives.", count: "140+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Gearboxes", desc: "Helical, worm, bevel and reduction gearbox assemblies.", count: "110+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Pneumatic Parts", desc: "FRL units, cylinders, valves, hoses and connectors.", count: "175+ Products", image: "assets/brake-disc-card.svg" },
+          { title: "Seals and Couplings", desc: "Oil seals, mechanical seals, jaw and chain couplings.", count: "220+ Products", image: "assets/brake-disc-card.svg" }
+        ],
+        brands: ["SKF", "NSK", "FAG", "Fenner", "Bonfiglioli", "Bosch Rexroth", "Janatics", "Parker", "ABB", "Siemens", "Hiwin", "Wurth"],
+        brandsPage: {
+          title: "Browse Industrial Brands",
+          copy: "Leading brands for bearings, motors, hydraulic products, pneumatic systems, and industrial maintenance supplies."
+        },
+        contactPage: {
+          title: "Contact SV Enterprises Industrial Desk",
+          copy: "Reach us for specification matching, bulk pricing, availability, and urgent industrial product enquiries.",
+          subtitle: "Industrial Products Wholesale Dealer",
+          address: "Industrial Supply Market, Shivajinagar, Bangalore - 560001",
+          hoursKicker: "Support Hours",
+          hoursTitle: "Industrial Counter Timing",
+          hoursCopy: "Monday - Saturday: 9:00 AM - 6:30 PM<br>Sunday: On call for repeat buyers",
+          mapTitle: "Industrial Supply Counter, Bangalore",
+          mapCopy: "Open location in Google Maps"
+        },
+        searchPage: {
+          breadcrumb: "Home > Search",
+          title: "Search<br>Industrial Products",
+          copy: "Search by size, specification, model, application, brand, or industrial category.",
+          placeholder: "Search bearing size, motor model, hose spec...",
+          suggestionLabel: "Popular searches",
+          resultsTitle: "Suggested industrial products",
+          seeAll: "See all 18 ->",
+          filters: ["All", "Bearings", "Hydraulics", "Motors", "Pneumatics"],
+          suggestions: ["6205 ZZ", "3 phase motor", "Hydraulic hose", "Pneumatic cylinder", "Mechanical seal"],
+          results: [
+            { category: "Bearings", product: "Deep Groove Bearing", code: "BRG", meta: "6205 ZZ", price: "₹185", status: "Ready stock" },
+            { category: "Motors", product: "3 Phase Electric Motor", code: "MTR", meta: "2 HP Foot Mount", price: "₹8,900", status: "Dealer supply" },
+            { category: "Hydraulic Parts", product: "Hydraulic Hose Assembly", code: "HYD", meta: "1/2 inch 2SN", price: "₹1,250", status: "Made to order" },
+            { category: "Pneumatic Parts", product: "Pneumatic Cylinder", code: "CYL", meta: "SC 63 x 100", price: "₹1,780", status: "In stock" }
+          ]
+        },
+        filterPanel: {
+          title: 'Filter <span>Products</span>',
+          copy: "Narrow industrial results by category, brand, application, and specification family.",
+          fields: [
+            { label: "Category", placeholder: "Select Category", options: ["Bearings", "Hydraulic Parts", "Motors", "Gearboxes", "Pneumatic Parts", "Seals and Couplings"] },
+            { label: "Brand", placeholder: "Select Brand", options: ["SKF", "Parker", "ABB", "Janatics", "Fenner", "Siemens"] },
+            { label: "Application", placeholder: "Select Application", options: ["Conveyor", "Compressor", "Pump", "Machine Tool", "Hydraulic Power Pack"] },
+            { label: "Product Family", placeholder: "Select Product Family", options: ["Rolling", "Power Transmission", "Fluid Power", "Sealing", "Electrical Drive"] },
+            { label: "Size / Spec", placeholder: "Select Size / Spec", options: ["6205", "1/2 inch", "2 HP", "SC 63", "NM Coupling"] },
+            { label: "Supply Type", placeholder: "Select Supply Type", options: ["Stock Item", "Made to Order", "Bulk Supply", "Dealer Price", "Service Replacement"] }
+          ]
+        },
+        explore: {
+          title: "Search by Application",
+          copy: "Choose the industrial use case to explore common maintenance and replacement items faster.",
+          ranges: {
+            conveyors: { title: "Conveyor Systems", copy: "Bearings, couplings, geared motors, chains, and conveyor maintenance items.", image: "assets/hero-machine-parts-cutout.png", parts: ["Bearing Housing", "Chain Coupling", "Geared Motor", "Rubber Lagging", "Take-up Bearing", "Roller Chain", "V Belt", "Drive Sprocket"] },
+            compressors: { title: "Compressors", copy: "Filters, valves, seals, hoses and service items for air compressor maintenance.", image: "assets/hero-machine-parts-cutout.png", parts: ["Air Intake Filter", "NRV Valve", "Pressure Switch", "Compressor Oil Seal", "Discharge Hose", "Drain Valve", "Motor Pulley", "Belt Set"] },
+            hydraulics: { title: "Hydraulic Power Packs", copy: "Hydraulic hoses, seals, pumps, valves and line accessories.", image: "assets/hero-machine-parts-cutout.png", parts: ["Hydraulic Hose", "Seal Kit", "Directional Valve", "Gear Pump", "Pressure Gauge", "Return Line Filter", "Hose Fittings", "Tank Breather"] },
+            packaging: { title: "Packaging Machines", copy: "Sensors, pneumatic cylinders, heaters, couplings and wear parts.", image: "assets/hero-machine-parts-cutout.png", parts: ["Photo Sensor", "Pneumatic Cylinder", "Solenoid Valve", "Jaw Coupling", "Heater Cartridge", "Bearing Insert", "Timing Belt", "Guide Roller"] },
+            pumps: { title: "Industrial Pumps", copy: "Mechanical seals, bearings, shafts, couplings and electric drive items.", image: "assets/hero-machine-parts-cutout.png", parts: ["Mechanical Seal", "Impeller Nut", "Deep Groove Bearing", "Motor Terminal Box", "Jaw Spider", "Pump Shaft Sleeve", "Gland Packing", "Flexible Coupling"] },
+            panels: { title: "Industrial Panels", copy: "Motors, relays, breakers, lamps and electrical maintenance supplies.", image: "assets/hero-machine-parts-cutout.png", parts: ["Contactor", "Overload Relay", "Panel Fan Filter", "Indicator Lamp", "Terminal Blocks", "Motor Protection Breaker", "Push Button", "Cable Gland"] }
+          },
+          items: [
+            { key: "conveyors", title: "Conveyors", desc: "Drive, bearing and transmission items for moving systems.", badge: "CV" },
+            { key: "compressors", title: "Compressors", desc: "Air system service parts, filters, valves and seals.", badge: "CP" },
+            { key: "hydraulics", title: "Hydraulic Power Packs", desc: "Hoses, pumps, fittings, valves and seal kits.", badge: "HY" },
+            { key: "packaging", title: "Packaging Machines", desc: "Sensors, cylinders, couplings and wear parts.", badge: "PK" },
+            { key: "pumps", title: "Industrial Pumps", desc: "Seals, bearings, couplings and drive accessories.", badge: "PM" },
+            { key: "panels", title: "Electrical Panels", desc: "Control gear, relays, breakers and panel accessories.", badge: "EP" }
+          ]
+        },
+        detail: {
+          compatTitle: "Suitable For",
+          specTitle: "Technical Specs",
+          descriptionTitle: "Product Description",
+          primaryLabel: "WhatsApp for Pricing",
+          secondaryLabel: "Call Supply Desk",
+          noteLabel: "Bulk Supply<br>Available",
+          metaPoints: ["Dealer Pricing", "Spec Matching", "Bangalore Supply"],
+          trust: [
+            { title: "Standard Sizes", subtitle: "Ready stock", icon: "shield" },
+            { title: "Fast Dispatch", subtitle: "Across Bangalore", icon: "truck" },
+            { title: "Bulk Billing", subtitle: "GST invoice", icon: "doc" }
+          ]
+        },
+        footer: {
+          copy: "Bangalore industrial products wholesale supplier for bearings, motors, hydraulics, pneumatics, gearboxes, sealing products, and factory maintenance needs."
+        },
+        catalog: {
+          "Bearings": { copy: "Moving industrial bearing sizes for maintenance teams, machine builders, and repeat supply buyers.", products: [{ name: "Deep Groove Bearing", oem: "6205 ZZ", desc: "Standard deep groove bearing for motors, pumps and rotating assemblies.", brand: "SKF", image: "assets/brake-disc-card.svg", fallback: "BR", popularity: 1, compatibility: ["Electric motors", "Industrial pumps", "Conveyor rollers", "General machinery"], specs: ["Type: Deep Groove Ball Bearing", "Size: 25 x 52 x 15 mm", "Shield: Double metal shield", "Series: 6205", "Lubrication: Pre-greased", "Application: General rotating equipment"], description: "Reliable deep groove bearing for regular industrial rotation duty. Suitable for motors, pumps, conveyors and other common maintenance requirements." }, { name: "Pillow Block Unit", oem: "UCP205", desc: "Mounted bearing housing unit for shafts and conveyor support frames.", brand: "NTN", image: "assets/brake-disc-card.svg", fallback: "PB", popularity: 2 }, { name: "Taper Roller Bearing", oem: "30205", desc: "Load-supporting taper roller bearing for heavier radial and axial duty.", brand: "FAG", image: "assets/brake-disc-card.svg", fallback: "TR", popularity: 3 }, { name: "Needle Bearing", oem: "HK2020", desc: "Compact needle bearing for limited space industrial assemblies.", brand: "IKO", image: "assets/brake-disc-card.svg", fallback: "NB", popularity: 4 }] },
+          "Hydraulic Parts": { copy: "Hydraulic service items for power packs, construction support, presses and machine maintenance.", products: [{ name: "Hydraulic Hose Assembly", oem: "1/2 inch 2SN", desc: "High pressure hose assembly with crimped end fittings.", brand: "PARKER", image: "assets/brake-disc-card.svg", fallback: "HH", popularity: 1 }, { name: "Hydraulic Seal Kit", oem: "CYL-63-SEAL", desc: "Seal kit for standard hydraulic cylinder repair and leakage control.", brand: "HALLITE", image: "assets/brake-disc-card.svg", fallback: "SK", popularity: 2 }, { name: "Gear Pump", oem: "GP-16CC", desc: "Hydraulic gear pump for compact power pack and machine service use.", brand: "YUKEN", image: "assets/brake-disc-card.svg", fallback: "GP", popularity: 3 }, { name: "Directional Valve", oem: "4WE6", desc: "Directional control valve for hydraulic line flow switching.", brand: "BOSCH REXROTH", image: "assets/brake-disc-card.svg", fallback: "DV", popularity: 4 }] },
+          "Motors": { copy: "Industrial electric motors and geared drive products for factory and utility applications.", products: [{ name: "3 Phase Electric Motor", oem: "2 HP Foot Mount", desc: "Reliable three phase induction motor for general industrial machinery.", brand: "ABB", image: "assets/brake-disc-card.svg", fallback: "EM", popularity: 1 }, { name: "Brake Motor", oem: "1 HP B14", desc: "AC brake motor for controlled stopping in machinery and conveyor use.", brand: "CG", image: "assets/brake-disc-card.svg", fallback: "BM", popularity: 2 }, { name: "Geared Motor", oem: "40 RPM", desc: "Compact geared motor for torque-driven low-speed applications.", brand: "BONFIGLIOLI", image: "assets/brake-disc-card.svg", fallback: "GM", popularity: 3 }, { name: "Motor Cooling Fan", oem: "Frame 100", desc: "Cooling fan replacement for standard TEFC industrial motors.", brand: "SIEMENS", image: "assets/brake-disc-card.svg", fallback: "MF", popularity: 4 }] },
+          "Gearboxes": { copy: "Reduction gearbox supply for conveyors, mixers, machine transmissions and repair requirements.", products: [{ name: "Worm Gearbox", oem: "NMRV 063", desc: "Compact worm reduction gearbox for low speed torque transfer.", brand: "FENNER", image: "assets/brake-disc-card.svg", fallback: "WG", popularity: 1 }, { name: "Helical Gearbox", oem: "H Series 80", desc: "Industrial helical gearbox for efficient drive transmission.", brand: "BONFIGLIOLI", image: "assets/brake-disc-card.svg", fallback: "HG", popularity: 2 }, { name: "Gear Coupling Hub", oem: "GC-90", desc: "Drive coupling hub for gearbox and shaft alignment assemblies.", brand: "LOVEJOY", image: "assets/brake-disc-card.svg", fallback: "CH", popularity: 3 }, { name: "Reducer Oil Seal", oem: "80 x 100", desc: "Gearbox seal for maintenance replacement and leakage prevention.", brand: "NAK", image: "assets/brake-disc-card.svg", fallback: "OS", popularity: 4 }] },
+          "Pneumatic Parts": { copy: "Pneumatic controls and accessories for automation, packaging, and compressed air systems.", products: [{ name: "Pneumatic Cylinder", oem: "SC 63 x 100", desc: "Standard pneumatic cylinder for linear motion in automation setups.", brand: "JANATICS", image: "assets/brake-disc-card.svg", fallback: "PC", popularity: 1 }, { name: "FRL Unit", oem: "1/2 inch", desc: "Filter regulator lubricator unit for compressed air treatment.", brand: "AIRTAC", image: "assets/brake-disc-card.svg", fallback: "FR", popularity: 2 }, { name: "Solenoid Valve", oem: "5/2 24VDC", desc: "Directional pneumatic valve for machine actuation control.", brand: "SMC", image: "assets/brake-disc-card.svg", fallback: "SV", popularity: 3 }, { name: "PU Tube Roll", oem: "8 x 5 mm", desc: "Flexible pneumatic tubing for workshop and automation routing.", brand: "JANATICS", image: "assets/brake-disc-card.svg", fallback: "PU", popularity: 4 }] },
+          "Seals and Couplings": { copy: "Sealing and transmission support items for pumps, motors, shafts and rotating machinery.", products: [{ name: "Mechanical Seal", oem: "MG1 28 mm", desc: "General-duty mechanical seal for pump maintenance replacement.", brand: "BURGMANN", image: "assets/brake-disc-card.svg", fallback: "MS", popularity: 1 }, { name: "Jaw Coupling Set", oem: "L095", desc: "Flexible jaw coupling for motor to pump or gearbox connection.", brand: "FENNER", image: "assets/brake-disc-card.svg", fallback: "JC", popularity: 2 }, { name: "Oil Seal", oem: "40 x 62 x 10", desc: "Nitrile oil seal for shaft sealing in reducers and pump drives.", brand: "NAK", image: "assets/brake-disc-card.svg", fallback: "OS", popularity: 3 }, { name: "Chain Coupling", oem: "KC 5012", desc: "Heavy-duty chain coupling for industrial drive transmission.", brand: "ROLON", image: "assets/brake-disc-card.svg", fallback: "CC", popularity: 4 }] }
+        }
+      }
+    };
+    let currentProduct = null;
+    const categorySlugOverrides = {
+      automobile: {},
+      industrial: {
+        "Hydraulic Parts": "hydraulic-hoses"
+      }
+    };
+    const productSlugOverrides = {
+      automobile: {},
+      industrial: {
+        "Bearings": {
+          "Deep Groove Bearing": "skf-6205"
+        }
+      }
+    };
+
+    function slugify(value) {
+      return String(value || "")
+        .toLowerCase()
+        .replace(/&/g, " and ")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
+    function getCategorySlug(category, mode = currentHomeMode) {
+      return categorySlugOverrides[mode]?.[category] || slugify(category);
+    }
+
+    function getProductSlug(product, category, mode = currentHomeMode) {
+      return productSlugOverrides[mode]?.[category]?.[product?.name] || slugify(product?.name);
+    }
+
+    function getCategoryUrl(category, mode = currentHomeMode) {
+      return "/" + mode + "/" + getCategorySlug(category, mode) + "/";
+    }
+
+    function getProductUrl(product, category, mode = currentHomeMode) {
+      return getCategoryUrl(category, mode) + getProductSlug(product, category, mode) + "/";
+    }
+
+    function findCategoryBySlug(mode, slug) {
+      const data = siteModes[mode];
+      if (!data) return null;
+      return Object.keys(data.catalog).find((category) => getCategorySlug(category, mode) === slug) || null;
+    }
+
+    function findProductBySlug(mode, category, slug) {
+      const products = siteModes[mode]?.catalog?.[category]?.products || [];
+      return products.find((product) => getProductSlug(product, category, mode) === slug) || null;
+    }
+
+    function getAbsoluteUrl(path) {
+      return SITE_URL.replace(/\/$/, "") + (path || "/");
+    }
+
+    function getSeoTitle(type, mode = currentHomeMode, category, product) {
+      if (type === "product" && product) {
+        return product.name + " " + (product.oem || "").replace(/\s+/g, " ").trim() + " | " + category + " Bangalore | SV Enterprises";
+      }
+      if (type === "category" && category) {
+        const title = mode === "industrial" && category === "Hydraulic Parts" ? "Hydraulic Hoses & Hydraulic Parts" : category;
+        return title + " Wholesale Dealer in Bangalore | SV Enterprises";
+      }
+      return mode === "industrial"
+        ? "SV Enterprises - Industrial Products Wholesale Dealer Bangalore"
+        : "SV Enterprises - Automobile Spare Parts Bangalore";
+    }
+
+    function getSeoDescription(type, mode = currentHomeMode, category, product) {
+      if (type === "product" && product) {
+        return "Enquire for " + product.name + " (" + (product.oem || "standard specification") + ") from SV Enterprises, Bangalore wholesale dealer for " + category.toLowerCase() + ".";
+      }
+      if (type === "category" && category) {
+        const copy = siteModes[mode]?.catalog?.[category]?.copy || "";
+        return copy + " Available from SV Enterprises, Bangalore wholesale dealer for " + (mode === "industrial" ? "industrial products." : "automobile spare parts.");
+      }
+      return siteModes[mode]?.home?.copy || "SV Enterprises Bangalore wholesale product enquiry website.";
+    }
+
+    function getStructuredData(type, mode = currentHomeMode, category, product, path = location.pathname) {
+      const base = {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": getAbsoluteUrl("/") + "#business",
+            name: "SV Enterprises",
+            url: getAbsoluteUrl("/"),
+            telephone: "+91 80 2345 6789",
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "Bangalore",
+              addressRegion: "Karnataka",
+              addressCountry: "IN"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: getAbsoluteUrl("/") }
+            ]
+          }
+        ]
+      };
+      if (category) {
+        base["@graph"][1].itemListElement.push({ "@type": "ListItem", position: 2, name: category, item: getAbsoluteUrl(getCategoryUrl(category, mode)) });
+      }
+      if (product) {
+        base["@graph"][1].itemListElement.push({ "@type": "ListItem", position: 3, name: product.name, item: getAbsoluteUrl(path) });
+        base["@graph"].push({
+          "@type": "Product",
+          name: product.name,
+          brand: product.brand || "SV Enterprises",
+          sku: product.oem || getProductSlug(product, category, mode),
+          description: product.description || product.desc || getSeoDescription(type, mode, category, product),
+          category: category,
+          url: getAbsoluteUrl(path)
+        });
+      } else if (category) {
+        const products = siteModes[mode]?.catalog?.[category]?.products || [];
+        base["@graph"].push({
+          "@type": "ItemList",
+          name: category + " products",
+          url: getAbsoluteUrl(path),
+          itemListElement: products.map((item, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name: item.name,
+            url: getAbsoluteUrl(getProductUrl(item, category, mode))
+          }))
+        });
+      }
+      return base;
+    }
+
+    function updateSeo(type = "home", mode = currentHomeMode, category, product, path = location.pathname) {
+      const title = getSeoTitle(type, mode, category, product);
+      const description = getSeoDescription(type, mode, category, product);
+      const canonical = getAbsoluteUrl(path === "/index.html" ? "/" : path);
+      document.title = title;
+      document.querySelector('meta[name="description"]')?.setAttribute("content", description);
+      document.querySelector('meta[name="keywords"]')?.setAttribute("content", [category, product?.name, mode === "industrial" ? "industrial products Bangalore" : "automobile spare parts Bangalore", "SV Enterprises"].filter(Boolean).join(", "));
+      document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonical);
+      document.querySelector('meta[property="og:title"]')?.setAttribute("content", title);
+      document.querySelector('meta[property="og:description"]')?.setAttribute("content", description);
+      document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonical);
+      const schema = document.getElementById("structured-data");
+      if (schema) schema.textContent = JSON.stringify(getStructuredData(type, mode, category, product, path));
+    }
 
     function setMobileNav(open) {
       document.querySelector(".mobile-nav").classList.toggle("open", open);
@@ -2699,6 +4295,7 @@
       if (push) {
         const path = id === "home" ? "/index.html" : "/" + id;
         history.pushState({ page: id }, "", path);
+        updateSeo(id === "home" ? "home" : id, currentHomeMode, currentCategory, currentProduct, path);
       }
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -2707,29 +4304,384 @@
       showPage("home");
     }
 
+    function getModeData() {
+      return siteModes[currentHomeMode] || siteModes.automobile;
+    }
+
+    function getModeCatalog() {
+      return getModeData().catalog;
+    }
+
+    function getDefaultCategory() {
+      return getModeData().categories[0]?.title || Object.keys(getModeCatalog())[0] || "";
+    }
+
+    function findProduct(category, productName) {
+      const section = getModeCatalog()[category];
+      if (!section) return null;
+      return section.products.find((item) => item.name === productName) || null;
+    }
+
+    function getFallbackCompatibility() {
+      return currentHomeMode === "industrial"
+        ? ["Conveyor systems", "Industrial pumps", "Packaging machines", "Factory maintenance"]
+        : ["Passenger cars", "Utility vehicles", "Commercial fleets", "Workshop replacement"];
+    }
+
+    function getFallbackSpecs(category, product) {
+      if (product?.specs?.length) return product.specs;
+      if (currentHomeMode === "industrial") {
+        return ["Supply: Wholesale", "Type: Standard industrial item", "Use: Maintenance replacement", "Support: Specification matching"];
+      }
+      return ["Supply: Wholesale", "Type: OEM replacement", "Fitment: Workshop ready", "Support: OEM matching"];
+    }
+
+    function getNormalizedProduct(product, category) {
+      const safeCategory = category || currentCategory || getDefaultCategory();
+      const fallbackProduct = product || getModeCatalog()[safeCategory]?.products[0] || { name: "", oem: "", desc: "", brand: "" };
+      return {
+        ...fallbackProduct,
+        category: safeCategory,
+        compatibility: fallbackProduct.compatibility || getFallbackCompatibility(),
+        specs: getFallbackSpecs(safeCategory, fallbackProduct),
+        description: fallbackProduct.description || fallbackProduct.desc || "",
+        status: fallbackProduct.status || (currentHomeMode === "industrial" ? "Ready stock" : "In Stock")
+      };
+    }
+
+    function getMetaPointIcon(label) {
+      if (/price/i.test(label)) return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"></path></svg>';
+      if (/enquiry|matching/i.test(label)) return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m13 2-8 11h6l-1 9 8-11h-6z"></path></svg>';
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-4.35 7-11a7 7 0 1 0-14 0c0 6.65 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>';
+    }
+
+    function getTrustIcon(icon) {
+      if (icon === "truck") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="13" rx="2"></rect><path d="M16 10h3l4 4v6h-7z"></path><circle cx="5.5" cy="18.5" r="1.5"></circle><circle cx="18.5" cy="18.5" r="1.5"></circle></svg>';
+      if (icon === "doc") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16l4-2 4 2 4-2 4 2V8z"></path><path d="M14 2v6h6"></path></svg>';
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 9.74 8 10 4.5-.26 8-5 8-10V6l-8-4Z"></path><path d="m9 12 2 2 4-4"></path></svg>';
+    }
+
+    function renderNavigation() {
+      const data = getModeData();
+      document.querySelector(".site-header .brand-sub").textContent = data.brandSub;
+      document.getElementById("mobile-brand-sub").textContent = data.brandSub;
+      document.querySelectorAll('[data-nav-role="explore"]').forEach((node) => { node.textContent = data.nav.explore; });
+      document.querySelectorAll('[data-nav-role="search"]').forEach((node) => { node.textContent = data.nav.search; });
+      document.querySelectorAll('[data-nav-role="quote"]').forEach((node) => { node.textContent = data.nav.quote; });
+      const mobileSearch = document.querySelector('.mobile-link[data-page="search"]');
+      if (mobileSearch) mobileSearch.textContent = data.nav.mobileSearch;
+    }
+
+    function renderHeroPoints(points) {
+      const wrap = document.getElementById("hero-points");
+      if (!wrap) return;
+      wrap.innerHTML = "";
+      points.forEach((point) => {
+        const item = document.createElement("div");
+        item.className = "hero-point";
+        item.innerHTML = '<span class="hero-point-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 4 4L19 6"></path></svg></span><span>' + point + "</span>";
+        wrap.appendChild(item);
+      });
+    }
+
+    function renderHeroBrands(brands) {
+      const wrap = document.getElementById("hero-brand-list");
+      if (!wrap) return;
+      const repeated = [...brands, ...brands];
+      wrap.innerHTML = repeated.map((brand) => '<span class="hero-brand-pill">' + brand + "</span>").join("");
+    }
+
+    function renderHomeCategories(items) {
+      const grid = document.getElementById("home-category-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      items.forEach((item) => {
+        const card = document.createElement("a");
+        card.className = "card";
+        card.href = getCategoryUrl(item.title);
+        card.onclick = (event) => {
+          event.preventDefault();
+          openCategoryPage(item.title);
+        };
+        card.innerHTML = '<div class="cat-visual"><img src="' + item.image + '" alt="' + item.title + '"></div><h3>' + item.title + '</h3><p>' + item.desc + '</p><div class="count">' + item.count + "</div>";
+        grid.appendChild(card);
+      });
+    }
+
+    function renderHomeFeatured(items) {
+      const grid = document.getElementById("home-featured-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      items.forEach((item) => {
+        const product = findProduct(item.category, item.product);
+        if (!product) return;
+        const card = document.createElement("a");
+        card.className = "product-tile";
+        card.href = getProductUrl(product, item.category);
+        card.onclick = (event) => {
+          event.preventDefault();
+          openProductPage(product, item.category);
+        };
+        card.innerHTML = '<div class="product-img">' + item.code + '</div><div class="product-body"><h3>' + product.name + '</h3><div class="meta">OEM: ' + product.oem + '</div><div class="brand-text">' + product.brand + '</div><span class="mini-btn">Enquire</span></div>';
+        grid.appendChild(card);
+      });
+    }
+
+    function renderHomeSupplementarySections() {
+      const data = getModeData().home;
+      document.getElementById("home-brands-kicker").textContent = data.brandsKicker;
+      document.getElementById("home-brands-title").textContent = data.brandsTitle;
+      document.getElementById("home-advantage-kicker").textContent = data.advantageKicker;
+      document.getElementById("home-advantage-title").textContent = data.advantageTitle;
+      document.getElementById("home-contact-title").textContent = data.contactTitle;
+      document.getElementById("home-contact-copy").textContent = data.contactCopy;
+
+      const brandStrip = document.getElementById("home-brand-strip");
+      brandStrip.innerHTML = getModeData().brands.slice(0, 8).map((brand) => '<div class="brand-card"><strong>' + brand + '</strong></div>').join("");
+
+      const advantageGrid = document.getElementById("home-advantage-grid");
+      advantageGrid.innerHTML = data.advantages.map((item) => '<div class="brand-card"><strong>' + item.title + '</strong><p>' + item.copy + '</p></div>').join("");
+
+      const contactList = document.getElementById("home-contact-list");
+      contactList.innerHTML = data.contactList.map((item) => '<div class="biz-row"><div class="cat-icon">' + item.label.slice(0, 2).toUpperCase() + '</div><div><small>' + item.label + '</small><strong>' + item.value + '</strong></div></div>').join("");
+    }
+
+    function renderBrandsPage() {
+      const data = getModeData();
+      document.getElementById("brands-page-title").textContent = data.brandsPage.title;
+      document.getElementById("brands-page-copy").textContent = data.brandsPage.copy;
+      document.getElementById("brands-grid").innerHTML = data.brands.map((brand) => '<div class="brand-card"><strong>' + brand + '</strong><p>' + (currentHomeMode === "industrial" ? "Industrial supply and maintenance support" : "OEM and aftermarket availability") + '</p></div>').join("");
+    }
+
+    function renderContactPage() {
+      const data = getModeData().contactPage;
+      document.getElementById("contact-page-title").textContent = data.title;
+      document.getElementById("contact-page-copy").textContent = data.copy;
+      document.getElementById("contact-card-subtitle").textContent = data.subtitle;
+      document.getElementById("contact-address").textContent = data.address;
+      document.getElementById("contact-hours-kicker").textContent = data.hoursKicker;
+      document.getElementById("contact-hours-title").textContent = data.hoursTitle;
+      document.getElementById("contact-hours-copy").innerHTML = data.hoursCopy;
+      document.getElementById("contact-map-title").textContent = data.mapTitle;
+      document.getElementById("contact-map-copy").textContent = data.mapCopy;
+    }
+
+    function renderFilterForm() {
+      const panel = getModeData().filterPanel;
+      document.getElementById("filter-title").innerHTML = panel.title;
+      document.getElementById("filter-copy").textContent = panel.copy;
+      const form = document.getElementById("filter-form");
+      form.innerHTML = panel.fields.map((field) => '<label class="filter-field"><span>' + field.label + '</span><select><option>' + field.placeholder + '</option>' + field.options.map((option) => '<option>' + option + '</option>').join("") + '</select></label>').join("");
+    }
+
+    function renderSearchPage() {
+      const data = getModeData().searchPage;
+      document.getElementById("search-breadcrumb").innerHTML = data.breadcrumb.replace(">", "&gt;").replace("Search", "<span>Search</span>");
+      document.getElementById("search-page-title").innerHTML = data.title;
+      document.getElementById("search-page-copy").textContent = data.copy;
+      document.getElementById("search-page-input").placeholder = data.placeholder;
+      document.getElementById("search-submit-label").textContent = currentHomeMode === "industrial" ? "Search" : "Search";
+      document.getElementById("search-suggestion-label").textContent = data.suggestionLabel;
+      document.getElementById("search-results-title").textContent = data.resultsTitle;
+      document.getElementById("search-see-all").textContent = data.seeAll;
+
+      const suggestions = document.getElementById("search-suggestion-chips");
+      suggestions.innerHTML = data.suggestions.map((item) => '<button class="suggestion-chip" type="button">' + item + '</button>').join("");
+      suggestions.querySelectorAll(".suggestion-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const input = document.getElementById("search-page-input");
+          input.value = chip.textContent.trim();
+          input.focus();
+        });
+      });
+
+      document.getElementById("search-filter-row").innerHTML = data.filters.map((item, index) => '<button class="search-filter-chip' + (index === 0 ? ' active' : '') + '" type="button">' + item + '</button>').join("");
+
+      const resultsGrid = document.getElementById("search-results-grid");
+      resultsGrid.innerHTML = "";
+      data.results.forEach((item) => {
+        const product = findProduct(item.category, item.product) || { name: item.product, brand: "", oem: item.meta };
+        const card = document.createElement("a");
+        card.className = "demo-product-card";
+        card.href = getProductUrl(product, item.category);
+        card.onclick = (event) => {
+          event.preventDefault();
+          openProductPage(product, item.category);
+        };
+        card.innerHTML = '<div class="demo-product-visual">' + item.code + '</div><div class="demo-product-body"><h3>' + item.product + '</h3><p>' + item.meta + '<br>' + (product.brand || "") + ' - ' + item.category + '</p></div><div class="demo-product-price">' + item.price + '<span>' + item.status + '</span></div>';
+        resultsGrid.appendChild(card);
+      });
+    }
+
+    function renderFooter() {
+      document.getElementById("footer-brand-sub").textContent = getModeData().brandSub;
+      document.getElementById("footer-copy").textContent = getModeData().footer.copy;
+    }
+
+    function renderCategoriesOverview() {
+      const data = getModeData();
+      document.getElementById("categories-overview-title").textContent = data.categoriesOverview.title;
+      document.getElementById("categories-overview-copy").textContent = data.categoriesOverview.copy;
+      const grid = document.getElementById("category-overview-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      data.categories.forEach((item) => {
+        const card = document.createElement("a");
+        card.href = getCategoryUrl(item.title);
+        card.className = "category-overview-card";
+        card.onclick = (event) => {
+          event.preventDefault();
+          openCategoryPage(item.title);
+        };
+        card.innerHTML = '<div class="cat-visual"><img src="' + item.image + '" alt="' + item.title + '" loading="lazy"></div><h3>' + item.title + '</h3><p>' + item.desc + '</p><div class="category-overview-meta"><span class="category-overview-count">' + item.count + '</span><span class="category-overview-link">View products</span></div>';
+        grid.appendChild(card);
+      });
+    }
+
+    function openCategoriesPage(push = true) {
+      renderCategoriesOverview();
+      showPage("categories", false);
+      if (push) history.pushState({ page: "categories" }, "", "/categories");
+      updateSeo("categories", currentHomeMode, null, null, "/categories");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderCategoryChips(selectedCategory) {
+      const row = document.getElementById("category-chip-row");
+      if (!row) return;
+      row.innerHTML = "";
+      getModeData().categories.slice(0, 6).forEach((item) => {
+        const label = item.title.replace(" Parts", "").replace(" and Couplings", "");
+        const chip = document.createElement("button");
+        chip.className = "quick-chip" + (item.title === selectedCategory ? " active" : "");
+        chip.dataset.category = item.title;
+        chip.type = "button";
+        chip.textContent = label;
+        chip.onclick = () => openCategoryPage(item.title);
+        row.appendChild(chip);
+      });
+    }
+
     function updateCategoryChips(category) {
-      const selected = category || "All";
-      document.querySelectorAll(".quick-chip[data-category]").forEach((chip) => {
-        chip.classList.toggle("active", chip.dataset.category === selected);
+      renderCategoryChips(category || currentCategory || getDefaultCategory());
+    }
+
+    function renderProductDetail(product, category) {
+      const modeData = getModeData();
+      const detailData = getNormalizedProduct(product, category);
+      currentCategory = detailData.category;
+      currentProduct = detailData;
+      document.getElementById("detail-back-label").textContent = "Back to " + detailData.category;
+      document.getElementById("detail-image").src = detailData.image || "assets/brake-disc-card.svg";
+      document.getElementById("detail-image").alt = detailData.name;
+      document.getElementById("detail-title").textContent = detailData.name;
+      document.getElementById("detail-stock").textContent = detailData.status;
+      document.getElementById("detail-oem").textContent = "OEM: " + detailData.oem;
+      document.getElementById("detail-compat-title").textContent = modeData.detail.compatTitle;
+      document.getElementById("detail-spec-title").textContent = modeData.detail.specTitle;
+      document.getElementById("detail-description-title").textContent = modeData.detail.descriptionTitle;
+      document.getElementById("detail-description").textContent = detailData.description;
+      document.getElementById("detail-primary-label").textContent = modeData.detail.primaryLabel;
+      document.getElementById("detail-secondary-label").textContent = modeData.detail.secondaryLabel;
+      document.getElementById("detail-note-label").innerHTML = modeData.detail.noteLabel;
+
+      const metaRow = document.getElementById("detail-meta-row");
+      metaRow.innerHTML = '<span class="brand-chip">' + detailData.brand + '</span>' + modeData.detail.metaPoints.map((label) => '<span class="meta-point">' + getMetaPointIcon(label) + '<span>' + label + '</span></span>').join("");
+
+      const compatGrid = document.getElementById("detail-compat-grid");
+      compatGrid.innerHTML = detailData.compatibility.map((item) => '<div class="compat-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 16V9l2-3h10l2 3v7"></path><path d="M7 16h10"></path><path d="M6 13h12"></path><circle cx="7.5" cy="17.5" r="1.5"></circle><circle cx="16.5" cy="17.5" r="1.5"></circle></svg><span>' + item + '</span></div>').join("");
+
+      const specGrid = document.getElementById("detail-spec-grid");
+      specGrid.innerHTML = detailData.specs.map((item) => '<div class="spec-item"><span>' + item + '</span></div>').join("");
+
+      const trustRow = document.getElementById("detail-trust-row");
+      trustRow.innerHTML = modeData.detail.trust.map((item) => '<div class="detail-trust-item">' + getTrustIcon(item.icon) + '<div><strong>' + item.title + '</strong><span>' + item.subtitle + '</span></div></div>').join("");
+    }
+
+    function openProductPage(product, category, push = true) {
+      renderProductDetail(product, category);
+      showPage("product", false);
+      const selectedCategory = category || currentCategory;
+      const detailData = getNormalizedProduct(product, selectedCategory);
+      const path = getProductUrl(detailData, selectedCategory);
+      if (push) history.pushState({ page: "product", category: selectedCategory, product: detailData.name, mode: currentHomeMode }, "", path);
+      updateSeo("product", currentHomeMode, selectedCategory, detailData, path);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderCategoryProducts(category) {
+      const catalog = getModeCatalog();
+      const selectedCategory = category && catalog[category] ? category : getDefaultCategory();
+      const categoryData = catalog[selectedCategory];
+      const sortValue = document.getElementById("catalog-sort")?.value || "popular";
+      const products = [...categoryData.products];
+      const grid = document.getElementById("category-product-grid");
+
+      currentCategory = selectedCategory;
+      document.getElementById("category-heading").textContent = selectedCategory;
+      document.getElementById("category-copy").textContent = categoryData.copy;
+      document.getElementById("category-breadcrumb-current").textContent = selectedCategory;
+      document.getElementById("category-product-count").textContent = products.length + " products found";
+
+      if (sortValue === "name") products.sort((a, b) => a.name.localeCompare(b.name));
+      else if (sortValue === "oem") products.sort((a, b) => a.oem.localeCompare(b.oem));
+      else products.sort((a, b) => a.popularity - b.popularity);
+
+      updateCategoryChips(selectedCategory);
+      grid.innerHTML = "";
+      products.forEach((product) => {
+        const card = document.createElement("a");
+        card.className = "catalog-card";
+        card.href = getProductUrl(product, selectedCategory);
+        card.onclick = (event) => {
+          event.preventDefault();
+          openProductPage(product, selectedCategory);
+        };
+        const imageMarkup = product.image ? '<img src="' + product.image + '" alt="' + product.name + '" loading="lazy">' : '<span class="catalog-visual-fallback">' + product.fallback + '</span>';
+        card.innerHTML = '<div class="catalog-card-visual">' + imageMarkup + '</div><h3>' + product.name + '</h3><div class="catalog-oem">OEM: ' + product.oem + '</div><div class="catalog-desc">' + product.desc + '</div><span class="catalog-brand">' + product.brand + '</span><span class="catalog-enquire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11.5A8.5 8.5 0 0 1 7.53 19l-3.53 1 1.04-3.38A8.5 8.5 0 1 1 20 11.5Z"></path><path d="M8.5 9.5c.2 2 1.8 3.8 3.8 4.2"></path></svg>Enquire</span>';
+        grid.appendChild(card);
       });
     }
 
     function openCategoryPage(category, push = true) {
-      document.getElementById("category-heading").textContent = category || "All Categories";
-      updateCategoryChips(category);
+      renderCategoryProducts(category);
       showPage("category", false);
-      if (push) history.pushState({ page: "category", category: category || "All" }, "", "/category");
+      const selectedCategory = category || getDefaultCategory();
+      const path = getCategoryUrl(selectedCategory);
+      if (push) history.pushState({ page: "category", category: selectedCategory, mode: currentHomeMode }, "", path);
+      updateSeo("category", currentHomeMode, selectedCategory, null, path);
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function renderExplorePage() {
+      const data = getModeData().explore;
+      document.getElementById("vehicle-page-title").textContent = data.title;
+      document.getElementById("vehicle-page-copy").textContent = data.copy;
+      const list = document.getElementById("vehicle-type-list");
+      list.innerHTML = "";
+      data.items.forEach((item) => {
+        const card = document.createElement("button");
+        card.className = "vehicle-type-card";
+        card.type = "button";
+        card.onclick = () => openVehicleDetail(item.key);
+        card.innerHTML = '<span class="vehicle-type-icon"><strong>' + item.badge + '</strong></span><span><strong>' + item.title + '</strong><small>' + item.desc + '</small></span>';
+        list.appendChild(card);
+      });
+    }
+
     function openVehiclePage(push = true) {
+      renderExplorePage();
       showPage("vehicle", false);
       if (push) history.pushState({ page: "vehicle" }, "", "/vehicle");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function openVehicleDetail(type, push = true) {
-      const data = vehicleRanges[type] || vehicleRanges.construction;
+      const ranges = getModeData().explore.ranges;
+      const fallbackKey = Object.keys(ranges)[0];
+      const data = ranges[type] || ranges[fallbackKey];
+      document.getElementById("vehicle-detail-back").textContent = currentHomeMode === "industrial" ? "Back to applications" : "Back to vehicles";
+      document.getElementById("vehicle-detail-kicker").textContent = currentHomeMode === "industrial" ? "Industrial Range For" : "Product Range For";
       document.getElementById("vehicle-detail-title").textContent = data.title;
       document.getElementById("vehicle-detail-copy").textContent = data.copy;
       const image = document.getElementById("vehicle-detail-image");
@@ -2741,13 +4693,46 @@
         const row = document.createElement("button");
         row.type = "button";
         row.className = "range-item";
-        row.onclick = () => showPage("product");
-        row.innerHTML = '<span class="range-item-icon">' + String(index + 1).padStart(2, "0") + '</span><span><strong>' + part + '</strong><small>Available for ' + data.title + "</small></span>";
+        row.onclick = () => openCategoryPage(getDefaultCategory());
+        row.innerHTML = '<span class="range-item-icon">' + String(index + 1).padStart(2, "0") + '</span><span><strong>' + part + '</strong><small>Available for ' + data.title + '</small></span>';
         list.appendChild(row);
       });
       showPage("vehicle-detail", false);
       if (push) history.pushState({ page: "vehicle-detail", vehicle: type }, "", "/vehicle/" + type);
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function setHomeMode(mode) {
+      const nextMode = siteModes[mode] ? mode : "automobile";
+      currentHomeMode = nextMode;
+      document.body.setAttribute("data-home-mode", nextMode);
+      const data = getModeData();
+      document.getElementById("hero-title").innerHTML = data.home.title;
+      document.getElementById("hero-copy").textContent = data.home.copy;
+      document.getElementById("home-category-title").innerHTML = data.home.categoryTitle;
+      document.getElementById("home-featured-title").textContent = data.home.featuredTitle;
+      renderNavigation();
+      renderHeroPoints(data.home.points);
+      renderHeroBrands(data.brands);
+      renderHomeCategories(data.categories);
+      renderHomeFeatured(data.home.featured);
+      renderHomeSupplementarySections();
+      renderCategoriesOverview();
+      renderExplorePage();
+      renderBrandsPage();
+      renderContactPage();
+      renderSearchPage();
+      renderFooter();
+      renderFilterForm();
+
+      if (!getModeCatalog()[currentCategory]) currentCategory = getDefaultCategory();
+      renderCategoryProducts(currentCategory);
+      const remappedProduct = currentProduct ? findProduct(currentCategory, currentProduct.name) : null;
+      renderProductDetail(remappedProduct || getModeCatalog()[currentCategory]?.products[0], currentCategory);
+
+      document.getElementById("mode-automobile")?.classList.toggle("active", nextMode === "automobile");
+      document.getElementById("mode-industrial")?.classList.toggle("active", nextMode === "industrial");
+      updateSeo("home", nextMode, null, null, location.pathname === "/index.html" ? "/" : location.pathname);
     }
 
     function openFilterSheet() {
@@ -2791,7 +4776,10 @@
     }
 
     function applyFilterSelections() {
-      renderFilterSelections(getFilterSelections());
+      const selections = getFilterSelections();
+      renderFilterSelections(selections);
+      const badge = document.getElementById("catalog-filter-count");
+      if (badge) badge.textContent = String(Math.max(selections.length, 1));
       closeFilterSheet();
     }
 
@@ -2800,13 +4788,35 @@
         select.selectedIndex = 0;
       });
       renderFilterSelections([]);
+      const badge = document.getElementById("catalog-filter-count");
+      if (badge) badge.textContent = "0";
       closeFilterSheet();
     }
 
     function routeCurrentPath() {
       const path = location.pathname;
+      const parts = path.split("/").filter(Boolean);
       if (path === "/" || path === "/index.html") {
         showPage("home", false);
+        updateSeo("home", currentHomeMode, null, null, "/");
+      } else if ((parts[0] === "automobile" || parts[0] === "industrial") && parts.length >= 2) {
+        const mode = parts[0];
+        const category = findCategoryBySlug(mode, parts[1]);
+        if (!category) {
+          showPage("home", false);
+          updateSeo("home", mode, null, null, "/");
+          return;
+        }
+        if (currentHomeMode !== mode) setHomeMode(mode);
+        if (parts[2]) {
+          const product = findProductBySlug(mode, category, parts[2]);
+          if (product) openProductPage(product, category, false);
+          else openCategoryPage(category, false);
+        } else {
+          openCategoryPage(category, false);
+        }
+      } else if (path === "/categories") {
+        openCategoriesPage(false);
       } else if (path === "/category") {
         openCategoryPage(undefined, false);
       } else if (path === "/vehicle") {
@@ -2818,6 +4828,12 @@
         showPage(pageIds.includes(id) ? id : "home", false);
       }
     }
+
+    document.getElementById("catalog-sort")?.addEventListener("change", () => {
+      renderCategoryProducts(currentCategory);
+    });
+
+    setHomeMode("automobile");
 
     let heroSlideIndex = 0;
     function rotateHeroSlide() {
@@ -2831,22 +4847,12 @@
     const searchPrompts = ["Search by part name", "Search by OEM number", "Search by brand", "Search by product code"];
     let searchPromptIndex = 0;
     function rotateSearchPrompt() {
-      const inputs = document.querySelectorAll(".search-field input");
+      const inputs = document.querySelectorAll("#search-page-input");
       searchPromptIndex = (searchPromptIndex + 1) % searchPrompts.length;
       inputs.forEach((input) => {
         if (!input.value) input.placeholder = searchPrompts[searchPromptIndex];
       });
     }
-
-    document.querySelectorAll(".suggestion-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        const input = document.querySelector(".search-bar input");
-        if (input) {
-          input.value = chip.textContent.trim();
-          input.focus();
-        }
-      });
-    });
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeOverlays();
